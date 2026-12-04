@@ -16,43 +16,43 @@
   {
     "ticker":"BTP10.MI",
     "categoria":"Etf",
-    "valore_attuale":58.74,
-    "peso_percentuale":2.24,
+    "valore_attuale":59.01,
+    "peso_percentuale":2.25,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"BTP10.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":264.64,
-    "peso_percentuale":10.08,
+    "valore_attuale":265.89,
+    "peso_percentuale":10.12,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"CSSPX.MI",
     "categoria":"Etf",
-    "valore_attuale":368.84,
-    "peso_percentuale":14.06,
+    "valore_attuale":369.81,
+    "peso_percentuale":14.07,
     "titolo":"Core S&P 500"
   },
   {
     "ticker":"CSSX5E.MI",
     "categoria":"Etf",
-    "valore_attuale":64.96,
-    "peso_percentuale":2.48,
+    "valore_attuale":65.69,
+    "peso_percentuale":2.5,
     "titolo":"Core EURO STOXX 50"
   },
   {
     "ticker":"CVS",
     "categoria":"Azioni",
-    "valore_attuale":62.57,
-    "peso_percentuale":2.38,
+    "valore_attuale":63.48,
+    "peso_percentuale":2.42,
     "titolo":"CSV heath"
   },
   {
     "ticker":"CVX",
     "categoria":"Azioni",
-    "valore_attuale":94.09,
-    "peso_percentuale":3.59,
+    "valore_attuale":92.75,
+    "peso_percentuale":3.53,
     "titolo":"Chevron"
   },
   {
@@ -65,43 +65,43 @@
   {
     "ticker":"HEMA.MI",
     "categoria":"Etf",
-    "valore_attuale":224.51,
-    "peso_percentuale":8.56,
+    "valore_attuale":221.74,
+    "peso_percentuale":8.44,
     "titolo":"MSCI Emerging Markt"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Etf",
-    "valore_attuale":58.15,
+    "valore_attuale":58.26,
     "peso_percentuale":2.22,
     "titolo":"Euro Govt Bond 3-5y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Etf",
-    "valore_attuale":58.15,
+    "valore_attuale":58.26,
     "peso_percentuale":2.22,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":203.45,
-    "peso_percentuale":7.75,
+    "valore_attuale":203.84,
+    "peso_percentuale":7.76,
     "titolo":"Euro Govt Bond 3-5y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":203.45,
-    "peso_percentuale":7.75,
+    "valore_attuale":203.84,
+    "peso_percentuale":7.76,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"ISP.MI",
     "categoria":"Azioni",
     "valore_attuale":235.54,
-    "peso_percentuale":8.98,
+    "peso_percentuale":8.96,
     "titolo":"Intesa San Paolo"
   },
   {
@@ -114,8 +114,8 @@
   {
     "ticker":"NVDA",
     "categoria":"Azioni",
-    "valore_attuale":112.11,
-    "peso_percentuale":4.27,
+    "valore_attuale":111.41,
+    "peso_percentuale":4.24,
     "titolo":"Nvidia"
   },
   {
@@ -128,14 +128,14 @@
   {
     "ticker":"PPFB.DE",
     "categoria":"Commodities",
-    "valore_attuale":108.6,
-    "peso_percentuale":4.14,
+    "valore_attuale":109.97,
+    "peso_percentuale":4.18,
     "titolo":"Physical Gold ETC"
   },
   {
     "ticker":"QNTM.MI",
     "categoria":"Etf",
-    "valore_attuale":29.42,
+    "valore_attuale":29.54,
     "peso_percentuale":1.12,
     "titolo":"Quantum Computing USD"
   },
@@ -149,14 +149,14 @@
   {
     "ticker":"SWDA.MI",
     "categoria":"Etf",
-    "valore_attuale":531.37,
-    "peso_percentuale":20.25,
+    "valore_attuale":533.66,
+    "peso_percentuale":20.31,
     "titolo":"MSCI World"
   },
   {
     "ticker":"TSLA",
     "categoria":"Azioni",
-    "valore_attuale":61.95,
+    "valore_attuale":62.06,
     "peso_percentuale":2.36,
     "titolo":"tesla"
   },
@@ -164,7 +164,7 @@
     "ticker":"XRP-EUR",
     "categoria":"Crypto",
     "valore_attuale":8.54,
-    "peso_percentuale":0.33,
+    "peso_percentuale":0.32,
     "titolo":"XRP"
   }
 ]
