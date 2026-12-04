@@ -9,35 +9,35 @@
   {
     "ticker":"BTC-EUR",
     "categoria":"Crypto",
-    "valore_attuale":18.9,
-    "peso_percentuale":0.72,
+    "valore_attuale":16.99,
+    "peso_percentuale":0.64,
     "titolo":"Bitcoin"
   },
   {
     "ticker":"BTP10.MI",
     "categoria":"Etf",
-    "valore_attuale":59.01,
-    "peso_percentuale":2.25,
+    "valore_attuale":58.99,
+    "peso_percentuale":2.24,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"BTP10.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":265.89,
-    "peso_percentuale":10.12,
+    "valore_attuale":265.81,
+    "peso_percentuale":10.09,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"CSSPX.MI",
     "categoria":"Etf",
-    "valore_attuale":369.81,
+    "valore_attuale":370.7,
     "peso_percentuale":14.07,
     "titolo":"Core S&P 500"
   },
   {
     "ticker":"CSSX5E.MI",
     "categoria":"Etf",
-    "valore_attuale":65.69,
+    "valore_attuale":65.81,
     "peso_percentuale":2.5,
     "titolo":"Core EURO STOXX 50"
   },
@@ -45,77 +45,77 @@
     "ticker":"CVS",
     "categoria":"Azioni",
     "valore_attuale":63.48,
-    "peso_percentuale":2.42,
+    "peso_percentuale":2.41,
     "titolo":"CSV heath"
   },
   {
     "ticker":"CVX",
     "categoria":"Azioni",
     "valore_attuale":92.75,
-    "peso_percentuale":3.53,
+    "peso_percentuale":3.52,
     "titolo":"Chevron"
   },
   {
     "ticker":"ENEL.MI",
     "categoria":"Azioni",
-    "valore_attuale":47.81,
-    "peso_percentuale":1.82,
+    "valore_attuale":47.76,
+    "peso_percentuale":1.81,
     "titolo":"Enel"
   },
   {
     "ticker":"HEMA.MI",
     "categoria":"Etf",
-    "valore_attuale":221.74,
-    "peso_percentuale":8.44,
+    "valore_attuale":224.88,
+    "peso_percentuale":8.54,
     "titolo":"MSCI Emerging Markt"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Etf",
     "valore_attuale":58.26,
-    "peso_percentuale":2.22,
+    "peso_percentuale":2.21,
     "titolo":"Euro Govt Bond 3-5y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Etf",
     "valore_attuale":58.26,
-    "peso_percentuale":2.22,
+    "peso_percentuale":2.21,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":203.84,
-    "peso_percentuale":7.76,
+    "valore_attuale":203.83,
+    "peso_percentuale":7.74,
     "titolo":"Euro Govt Bond 3-5y"
   },
   {
     "ticker":"IBGX.MI",
     "categoria":"Obbligazioni",
-    "valore_attuale":203.84,
-    "peso_percentuale":7.76,
+    "valore_attuale":203.83,
+    "peso_percentuale":7.74,
     "titolo":"Amundi Btp Italy 10y"
   },
   {
     "ticker":"ISP.MI",
     "categoria":"Azioni",
-    "valore_attuale":235.54,
-    "peso_percentuale":8.96,
+    "valore_attuale":231.76,
+    "peso_percentuale":8.8,
     "titolo":"Intesa San Paolo"
   },
   {
     "ticker":"LDO.MI",
     "categoria":"Azioni",
-    "valore_attuale":44.58,
-    "peso_percentuale":1.7,
+    "valore_attuale":46.08,
+    "peso_percentuale":1.75,
     "titolo":"Leonardo-Finmeccanica"
   },
   {
     "ticker":"NVDA",
     "categoria":"Azioni",
     "valore_attuale":111.41,
-    "peso_percentuale":4.24,
+    "peso_percentuale":4.23,
     "titolo":"Nvidia"
   },
   {
@@ -128,29 +128,29 @@
   {
     "ticker":"PPFB.DE",
     "categoria":"Commodities",
-    "valore_attuale":109.97,
-    "peso_percentuale":4.18,
+    "valore_attuale":113.43,
+    "peso_percentuale":4.31,
     "titolo":"Physical Gold ETC"
   },
   {
     "ticker":"QNTM.MI",
     "categoria":"Etf",
-    "valore_attuale":29.54,
-    "peso_percentuale":1.12,
+    "valore_attuale":31.62,
+    "peso_percentuale":1.2,
     "titolo":"Quantum Computing USD"
   },
   {
     "ticker":"SOL-EUR",
     "categoria":"Crypto",
-    "valore_attuale":5.4,
-    "peso_percentuale":0.21,
+    "valore_attuale":5.29,
+    "peso_percentuale":0.2,
     "titolo":"Solana"
   },
   {
     "ticker":"SWDA.MI",
     "categoria":"Etf",
-    "valore_attuale":533.66,
-    "peso_percentuale":20.31,
+    "valore_attuale":535.33,
+    "peso_percentuale":20.32,
     "titolo":"MSCI World"
   },
   {
@@ -163,8 +163,8 @@
   {
     "ticker":"XRP-EUR",
     "categoria":"Crypto",
-    "valore_attuale":8.54,
-    "peso_percentuale":0.32,
+    "valore_attuale":7.87,
+    "peso_percentuale":0.3,
     "titolo":"XRP"
   }
 ]
