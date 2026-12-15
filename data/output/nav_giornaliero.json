@@ -1011,17 +1011,17 @@
     "Date":"2025-03-19",
     "capitale_versato":283.72,
     "costo_totale":289.72,
-    "valore_totale":255.0118829222,
-    "rendimento_percentuale":-10.1184678831,
-    "rendimento_netto_percentuale":-11.9798830173
+    "valore_totale":255.0118752928,
+    "rendimento_percentuale":-10.1184705721,
+    "rendimento_netto_percentuale":-11.9798856507
   },
   {
     "Date":"2025-03-20",
     "capitale_versato":283.72,
     "costo_totale":289.72,
-    "valore_totale":252.3726806986,
-    "rendimento_percentuale":-11.0486815527,
-    "rendimento_netto_percentuale":-12.8908322868
+    "valore_totale":252.3726730692,
+    "rendimento_percentuale":-11.0486842418,
+    "rendimento_netto_percentuale":-12.8908349202
   },
   {
     "Date":"2025-03-21",
@@ -1051,9 +1051,9 @@
     "Date":"2025-03-24",
     "capitale_versato":415.43,
     "costo_totale":423.43,
-    "valore_totale":394.6297375757,
-    "rendimento_percentuale":-5.0069235309,
-    "rendimento_netto_percentuale":-6.8016584617
+    "valore_totale":394.6297452051,
+    "rendimento_percentuale":-5.0069216944,
+    "rendimento_netto_percentuale":-6.8016566599
   },
   {
     "Date":"2025-03-25",
@@ -1075,9 +1075,9 @@
     "Date":"2025-03-27",
     "capitale_versato":425.46,
     "costo_totale":433.46,
-    "valore_totale":397.4768878886,
-    "rendimento_percentuale":-6.5771428833,
-    "rendimento_netto_percentuale":-8.3013685488
+    "valore_totale":397.4768802592,
+    "rendimento_percentuale":-6.5771446765,
+    "rendimento_netto_percentuale":-8.3013703089
   },
   {
     "Date":"2025-03-28",
@@ -1115,9 +1115,9 @@
     "Date":"2025-04-01",
     "capitale_versato":425.46,
     "costo_totale":433.46,
-    "valore_totale":385.4885864011,
-    "rendimento_percentuale":-9.3948699288,
-    "rendimento_netto_percentuale":-11.0670912192
+    "valore_totale":385.4885940305,
+    "rendimento_percentuale":-9.3948681356,
+    "rendimento_netto_percentuale":-11.0670894591
   },
   {
     "Date":"2025-04-02",
@@ -1131,33 +1131,33 @@
     "Date":"2025-04-03",
     "capitale_versato":500.46,
     "costo_totale":508.46,
-    "valore_totale":433.9730699712,
-    "rendimento_percentuale":-13.2851636552,
-    "rendimento_netto_percentuale":-14.6495161918
+    "valore_totale":433.9730661565,
+    "rendimento_percentuale":-13.2851644174,
+    "rendimento_netto_percentuale":-14.649516942
   },
   {
     "Date":"2025-04-04",
     "capitale_versato":563.97,
     "costo_totale":572.97,
-    "valore_totale":463.5612406536,
-    "rendimento_percentuale":-17.8039185323,
-    "rendimento_netto_percentuale":-19.0950240582
+    "valore_totale":463.5612332627,
+    "rendimento_percentuale":-17.8039198428,
+    "rendimento_netto_percentuale":-19.0950253482
   },
   {
     "Date":"2025-04-05",
     "capitale_versato":563.97,
     "costo_totale":572.97,
-    "valore_totale":463.4397001554,
-    "rendimento_percentuale":-17.8254694123,
-    "rendimento_netto_percentuale":-19.1162364251
+    "valore_totale":463.4396927644,
+    "rendimento_percentuale":-17.8254707228,
+    "rendimento_netto_percentuale":-19.116237715
   },
   {
     "Date":"2025-04-06",
     "capitale_versato":563.97,
     "costo_totale":572.97,
-    "valore_totale":459.1860128437,
-    "rendimento_percentuale":-18.5797094094,
-    "rendimento_netto_percentuale":-19.8586291004
+    "valore_totale":459.1860054527,
+    "rendimento_percentuale":-18.57971072,
+    "rendimento_netto_percentuale":-19.8586303903
   },
   {
     "Date":"2025-04-07",
@@ -1171,9 +1171,9 @@
     "Date":"2025-04-08",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":533.716428787,
-    "rendimento_percentuale":-18.3882397072,
-    "rendimento_netto_percentuale":-19.738269578
+    "valore_totale":533.7164332115,
+    "rendimento_percentuale":-18.3882390306,
+    "rendimento_netto_percentuale":-19.7382689127
   },
   {
     "Date":"2025-04-09",
@@ -1195,729 +1195,729 @@
     "Date":"2025-04-11",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":556.0487940334,
-    "rendimento_percentuale":-14.9733483136,
-    "rendimento_netto_percentuale":-16.3798676582
+    "valore_totale":556.0487808901,
+    "rendimento_percentuale":-14.9733503234,
+    "rendimento_netto_percentuale":-16.3798696347
   },
   {
     "Date":"2025-04-12",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":558.5662377004,
-    "rendimento_percentuale":-14.5884004311,
-    "rendimento_netto_percentuale":-16.0012876219
+    "valore_totale":558.5662245571,
+    "rendimento_percentuale":-14.5884024409,
+    "rendimento_netto_percentuale":-16.0012895985
   },
   {
     "Date":"2025-04-13",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":557.5379979373,
-    "rendimento_percentuale":-14.7456308489,
-    "rendimento_netto_percentuale":-16.1559171185
+    "valore_totale":557.537984794,
+    "rendimento_percentuale":-14.7456328587,
+    "rendimento_netto_percentuale":-16.155919095
   },
   {
     "Date":"2025-04-14",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":566.4890005272,
-    "rendimento_percentuale":-13.3769132335,
-    "rendimento_netto_percentuale":-14.8098409662
+    "valore_totale":566.4889931362,
+    "rendimento_percentuale":-13.3769143636,
+    "rendimento_netto_percentuale":-14.8098420777
   },
   {
     "Date":"2025-04-15",
     "capitale_versato":653.97,
     "costo_totale":664.97,
-    "valore_totale":572.6328968908,
-    "rendimento_percentuale":-12.4374364434,
-    "rendimento_netto_percentuale":-13.8859050948
+    "valore_totale":572.6328940354,
+    "rendimento_percentuale":-12.4374368801,
+    "rendimento_netto_percentuale":-13.8859055242
   },
   {
     "Date":"2025-04-16",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":614.5006983504,
-    "rendimento_percentuale":-13.568688081,
-    "rendimento_netto_percentuale":-14.8855633405
+    "valore_totale":614.5007061802,
+    "rendimento_percentuale":-13.5686869797,
+    "rendimento_netto_percentuale":-14.885562256
   },
   {
     "Date":"2025-04-17",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":608.1099684625,
-    "rendimento_percentuale":-14.467562842,
-    "rendimento_netto_percentuale":-15.7707427646
+    "valore_totale":608.1099660055,
+    "rendimento_percentuale":-14.4675631875,
+    "rendimento_netto_percentuale":-15.7707431049
   },
   {
     "Date":"2025-04-18",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":607.9026729744,
-    "rendimento_percentuale":-14.4967195558,
-    "rendimento_netto_percentuale":-15.7994552441
+    "valore_totale":607.9026705174,
+    "rendimento_percentuale":-14.4967199013,
+    "rendimento_netto_percentuale":-15.7994555844
   },
   {
     "Date":"2025-04-19",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":608.7142391844,
-    "rendimento_percentuale":-14.382570406,
-    "rendimento_netto_percentuale":-15.687045281
+    "valore_totale":608.7142367274,
+    "rendimento_percentuale":-14.3825707516,
+    "rendimento_netto_percentuale":-15.6870456214
   },
   {
     "Date":"2025-04-20",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":608.153420458,
-    "rendimento_percentuale":-14.4614511923,
-    "rendimento_netto_percentuale":-15.7647242326
+    "valore_totale":608.153418001,
+    "rendimento_percentuale":-14.4614515379,
+    "rendimento_netto_percentuale":-15.7647245729
   },
   {
     "Date":"2025-04-21",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":602.2527393078,
-    "rendimento_percentuale":-15.2913991719,
-    "rendimento_netto_percentuale":-16.5820270499
+    "valore_totale":602.2527443823,
+    "rendimento_percentuale":-15.2913984581,
+    "rendimento_netto_percentuale":-16.582026347
   },
   {
     "Date":"2025-04-22",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":608.3976724978,
-    "rendimento_percentuale":-14.4270964319,
-    "rendimento_netto_percentuale":-15.7308929044
+    "valore_totale":608.3976837018,
+    "rendimento_percentuale":-14.4270948561,
+    "rendimento_netto_percentuale":-15.7308913526
   },
   {
     "Date":"2025-04-23",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":628.658118435,
-    "rendimento_percentuale":-11.5774057365,
-    "rendimento_netto_percentuale":-12.9246203533
+    "valore_totale":628.6581258597,
+    "rendimento_percentuale":-11.5774046922,
+    "rendimento_netto_percentuale":-12.9246193249
   },
   {
     "Date":"2025-04-24",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":637.9755806467,
-    "rendimento_percentuale":-10.2668775551,
-    "rendimento_netto_percentuale":-11.6340594974
+    "valore_totale":637.9755875878,
+    "rendimento_percentuale":-10.2668765788,
+    "rendimento_netto_percentuale":-11.634058536
   },
   {
     "Date":"2025-04-25",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":648.6553197251,
-    "rendimento_percentuale":-8.764741167,
-    "rendimento_netto_percentuale":-10.1548097947
+    "valore_totale":648.6553247114,
+    "rendimento_percentuale":-8.7647404656,
+    "rendimento_netto_percentuale":-10.1548091041
   },
   {
     "Date":"2025-04-26",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":648.6638382895,
-    "rendimento_percentuale":-8.7635430061,
-    "rendimento_netto_percentuale":-10.1536298891
+    "valore_totale":648.6638432759,
+    "rendimento_percentuale":-8.7635423048,
+    "rendimento_netto_percentuale":-10.1536291985
   },
   {
     "Date":"2025-04-27",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":649.1242106537,
-    "rendimento_percentuale":-8.698790293,
-    "rendimento_netto_percentuale":-10.0898637542
+    "valore_totale":649.12421564,
+    "rendimento_percentuale":-8.6987895917,
+    "rendimento_netto_percentuale":-10.0898630636
   },
   {
     "Date":"2025-04-28",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":649.8761983248,
-    "rendimento_percentuale":-8.5930210382,
-    "rendimento_netto_percentuale":-9.9857060093
+    "valore_totale":649.8761926491,
+    "rendimento_percentuale":-8.5930218365,
+    "rendimento_netto_percentuale":-9.9857067954
   },
   {
     "Date":"2025-04-29",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":652.0228179627,
-    "rendimento_percentuale":-8.2910927377,
-    "rendimento_netto_percentuale":-9.6883779156
+    "valore_totale":652.022798888,
+    "rendimento_percentuale":-8.2910954206,
+    "rendimento_netto_percentuale":-9.6883805576
   },
   {
     "Date":"2025-04-30",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":650.7481115992,
-    "rendimento_percentuale":-8.4703838982,
-    "rendimento_netto_percentuale":-9.8649373798
+    "valore_totale":650.7481029961,
+    "rendimento_percentuale":-8.4703851082,
+    "rendimento_netto_percentuale":-9.8649385714
   },
   {
     "Date":"2025-05-01",
     "capitale_versato":710.97,
     "costo_totale":721.97,
-    "valore_totale":653.7603943535,
-    "rendimento_percentuale":-8.0466975606,
-    "rendimento_netto_percentuale":-9.4477063654
+    "valore_totale":653.7603802185,
+    "rendimento_percentuale":-8.0466995487,
+    "rendimento_netto_percentuale":-9.4477083233
   },
   {
     "Date":"2025-05-02",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":755.0284562228,
-    "rendimento_percentuale":-5.4997739311,
-    "rendimento_netto_percentuale":-6.7831578672
+    "valore_totale":755.0284577706,
+    "rendimento_percentuale":-5.4997737374,
+    "rendimento_netto_percentuale":-6.7831576761
   },
   {
     "Date":"2025-05-03",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":754.432698182,
-    "rendimento_percentuale":-5.5743396896,
-    "rendimento_netto_percentuale":-6.8567109668
+    "valore_totale":754.4326997298,
+    "rendimento_percentuale":-5.5743394959,
+    "rendimento_netto_percentuale":-6.8567107757
   },
   {
     "Date":"2025-05-04",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":753.3724029413,
-    "rendimento_percentuale":-5.7070474559,
-    "rendimento_netto_percentuale":-6.9876164622
+    "valore_totale":753.3724044891,
+    "rendimento_percentuale":-5.7070472622,
+    "rendimento_netto_percentuale":-6.9876162711
   },
   {
     "Date":"2025-05-05",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":755.560008514,
-    "rendimento_percentuale":-5.4332442377,
-    "rendimento_netto_percentuale":-6.717531697
+    "valore_totale":755.5600086306,
+    "rendimento_percentuale":-5.4332442231,
+    "rendimento_netto_percentuale":-6.7175316826
   },
   {
     "Date":"2025-05-06",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":750.674217112,
-    "rendimento_percentuale":-6.0447554837,
-    "rendimento_netto_percentuale":-7.3207381617
+    "valore_totale":750.6742182135,
+    "rendimento_percentuale":-6.0447553458,
+    "rendimento_netto_percentuale":-7.3207380257
   },
   {
     "Date":"2025-05-07",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":748.9547561937,
-    "rendimento_percentuale":-6.259965181,
-    "rendimento_netto_percentuale":-7.5330251499
+    "valore_totale":748.9547553062,
+    "rendimento_percentuale":-6.259965292,
+    "rendimento_netto_percentuale":-7.5330252594
   },
   {
     "Date":"2025-05-08",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":766.9137925011,
-    "rendimento_percentuale":-4.0121916341,
-    "rendimento_netto_percentuale":-5.3157780534
+    "valore_totale":766.9137955242,
+    "rendimento_percentuale":-4.0121912557,
+    "rendimento_netto_percentuale":-5.3157776801
   },
   {
     "Date":"2025-05-09",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":772.7909348357,
-    "rendimento_percentuale":-3.2766017703,
-    "rendimento_netto_percentuale":-4.5901780516
+    "valore_totale":772.7909293625,
+    "rendimento_percentuale":-3.2766024554,
+    "rendimento_netto_percentuale":-4.5901787273
   },
   {
     "Date":"2025-05-10",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":774.8109991025,
-    "rendimento_percentuale":-3.0237682138,
-    "rendimento_netto_percentuale":-4.3407781643
+    "valore_totale":774.8109936293,
+    "rendimento_percentuale":-3.0237688988,
+    "rendimento_netto_percentuale":-4.34077884
   },
   {
     "Date":"2025-05-11",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":773.4816735725,
-    "rendimento_percentuale":-3.1901481191,
-    "rendimento_netto_percentuale":-4.5048985058
+    "valore_totale":773.4816680993,
+    "rendimento_percentuale":-3.1901488042,
+    "rendimento_netto_percentuale":-4.5048991815
   },
   {
     "Date":"2025-05-12",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":797.687282368,
-    "rendimento_percentuale":-0.1605464075,
-    "rendimento_netto_percentuale":-1.5164410573
+    "valore_totale":797.687286734,
+    "rendimento_percentuale":-0.160545861,
+    "rendimento_netto_percentuale":-1.5164405183
   },
   {
     "Date":"2025-05-13",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":812.640607268,
-    "rendimento_percentuale":1.7110288582,
-    "rendimento_netto_percentuale":0.3297168127
+    "valore_totale":812.6405841317,
+    "rendimento_percentuale":1.7110259624,
+    "rendimento_netto_percentuale":0.3297139563
   },
   {
     "Date":"2025-05-14",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":820.6622124841,
-    "rendimento_percentuale":2.7150221515,
-    "rendimento_netto_percentuale":1.3200751243
+    "valore_totale":820.6621909941,
+    "rendimento_percentuale":2.7150194618,
+    "rendimento_netto_percentuale":1.3200724711
   },
   {
     "Date":"2025-05-15",
     "capitale_versato":798.97,
     "costo_totale":809.97,
-    "valore_totale":817.0039443483,
-    "rendimento_percentuale":2.257149123,
-    "rendimento_netto_percentuale":0.8684203549
+    "valore_totale":817.0039383097,
+    "rendimento_percentuale":2.2571483672,
+    "rendimento_netto_percentuale":0.8684196093
   },
   {
     "Date":"2025-05-16",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":887.1245399362,
-    "rendimento_percentuale":2.4428721476,
-    "rendimento_netto_percentuale":1.1579118939
+    "valore_totale":887.1245421505,
+    "rendimento_percentuale":2.4428724033,
+    "rendimento_netto_percentuale":1.1579121464
   },
   {
     "Date":"2025-05-17",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":886.688574441,
-    "rendimento_percentuale":2.3925279676,
-    "rendimento_netto_percentuale":1.1081991905
+    "valore_totale":886.6885766554,
+    "rendimento_percentuale":2.3925282233,
+    "rendimento_netto_percentuale":1.108199443
   },
   {
     "Date":"2025-05-18",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":888.8484697441,
-    "rendimento_percentuale":2.6419471511,
-    "rendimento_netto_percentuale":1.3544898621
+    "valore_totale":888.8484719584,
+    "rendimento_percentuale":2.6419474068,
+    "rendimento_netto_percentuale":1.3544901146
   },
   {
     "Date":"2025-05-19",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":883.9024661471,
-    "rendimento_percentuale":2.0707953101,
-    "rendimento_netto_percentuale":0.7905020864
+    "valore_totale":883.9024857373,
+    "rendimento_percentuale":2.0707975723,
+    "rendimento_netto_percentuale":0.7905043202
   },
   {
     "Date":"2025-05-20",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":884.3226274293,
-    "rendimento_percentuale":2.11931446,
-    "rendimento_netto_percentuale":0.8384126514
+    "valore_totale":884.3226242791,
+    "rendimento_percentuale":2.1193140962,
+    "rendimento_netto_percentuale":0.8384122922
   },
   {
     "Date":"2025-05-21",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":878.4950668872,
-    "rendimento_percentuale":1.4463626785,
-    "rendimento_netto_percentuale":0.173901831
+    "valore_totale":878.495066106,
+    "rendimento_percentuale":1.4463625883,
+    "rendimento_netto_percentuale":0.1739017419
   },
   {
     "Date":"2025-05-22",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":875.1800654464,
-    "rendimento_percentuale":1.0635547936,
-    "rendimento_netto_percentuale":-0.2041044225
+    "valore_totale":875.180056784,
+    "rendimento_percentuale":1.0635537933,
+    "rendimento_netto_percentuale":-0.2041054102
   },
   {
     "Date":"2025-05-23",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":863.0241285317,
-    "rendimento_percentuale":-0.3401817001,
-    "rendimento_netto_percentuale":-1.5902335848
+    "valore_totale":863.0241099089,
+    "rendimento_percentuale":-0.3401838506,
+    "rendimento_netto_percentuale":-1.5902357083
   },
   {
     "Date":"2025-05-24",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":863.6793480029,
-    "rendimento_percentuale":-0.264518632,
-    "rendimento_netto_percentuale":-1.5155195727
+    "valore_totale":863.67932938,
+    "rendimento_percentuale":-0.2645207825,
+    "rendimento_netto_percentuale":-1.5155216963
   },
   {
     "Date":"2025-05-25",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":864.0969522875,
-    "rendimento_percentuale":-0.2162947576,
-    "rendimento_netto_percentuale":-1.4679005796
+    "valore_totale":864.0969336646,
+    "rendimento_percentuale":-0.2162969081,
+    "rendimento_netto_percentuale":-1.4679027031
   },
   {
     "Date":"2025-05-26",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":867.4142067023,
-    "rendimento_percentuale":0.166773295,
-    "rendimento_netto_percentuale":-1.0896374218
+    "valore_totale":867.414204514,
+    "rendimento_percentuale":0.1667730423,
+    "rendimento_netto_percentuale":-1.0896376713
   },
   {
     "Date":"2025-05-27",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":880.0632263581,
-    "rendimento_percentuale":1.6274497221,
-    "rendimento_netto_percentuale":0.3527174656
+    "valore_totale":880.0632251129,
+    "rendimento_percentuale":1.6274495783,
+    "rendimento_netto_percentuale":0.3527173236
   },
   {
     "Date":"2025-05-28",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":878.7485217239,
-    "rendimento_percentuale":1.4756309946,
-    "rendimento_netto_percentuale":0.2028030291
+    "valore_totale":878.7485480977,
+    "rendimento_percentuale":1.4756340402,
+    "rendimento_netto_percentuale":0.2028060364
   },
   {
     "Date":"2025-05-29",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":880.2499137516,
-    "rendimento_percentuale":1.6490079046,
-    "rendimento_netto_percentuale":0.3740052398
+    "valore_totale":880.2499411609,
+    "rendimento_percentuale":1.6490110698,
+    "rendimento_netto_percentuale":0.3740083653
   },
   {
     "Date":"2025-05-30",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":870.2051862099,
-    "rendimento_percentuale":0.4890684677,
-    "rendimento_netto_percentuale":-0.7713848581
+    "valore_totale":870.205172001,
+    "rendimento_percentuale":0.4890668269,
+    "rendimento_netto_percentuale":-0.7713864783
   },
   {
     "Date":"2025-05-31",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":870.7520013257,
-    "rendimento_percentuale":0.5522132783,
-    "rendimento_netto_percentuale":-0.7090320848
+    "valore_totale":870.7519871168,
+    "rendimento_percentuale":0.5522116374,
+    "rendimento_netto_percentuale":-0.7090337051
   },
   {
     "Date":"2025-06-01",
     "capitale_versato":865.97,
     "costo_totale":876.97,
-    "valore_totale":871.1525885725,
-    "rendimento_percentuale":0.5984720686,
-    "rendimento_netto_percentuale":-0.6633535272
+    "valore_totale":871.1525743635,
+    "rendimento_percentuale":0.5984704278,
+    "rendimento_netto_percentuale":-0.6633551474
   },
   {
     "Date":"2025-06-02",
     "capitale_versato":953.97,
     "costo_totale":964.97,
-    "valore_totale":961.8582708704,
-    "rendimento_percentuale":0.8268887775,
-    "rendimento_netto_percentuale":-0.3224690021
+    "valore_totale":961.8582621869,
+    "rendimento_percentuale":0.8268878672,
+    "rendimento_netto_percentuale":-0.322469902
   },
   {
     "Date":"2025-06-03",
     "capitale_versato":953.97,
     "costo_totale":964.97,
-    "valore_totale":970.4832259055,
-    "rendimento_percentuale":1.7310005457,
-    "rendimento_netto_percentuale":0.5713365084
+    "valore_totale":970.4832314234,
+    "rendimento_percentuale":1.7310011241,
+    "rendimento_netto_percentuale":0.5713370803
   },
   {
     "Date":"2025-06-04",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":1000.2390945928,
-    "rendimento_percentuale":1.6534136806,
-    "rendimento_netto_percentuale":0.5295732125
+    "valore_totale":1000.2391023601,
+    "rendimento_percentuale":1.65341447,
+    "rendimento_netto_percentuale":0.5295739932
   },
   {
     "Date":"2025-06-05",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":989.5556376371,
-    "rendimento_percentuale":0.5676634081,
-    "rendimento_netto_percentuale":-0.5441734286
+    "valore_totale":989.5556342112,
+    "rendimento_percentuale":0.56766306,
+    "rendimento_netto_percentuale":-0.544173773
   },
   {
     "Date":"2025-06-06",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":997.3133498173,
-    "rendimento_percentuale":1.3560728292,
-    "rendimento_netto_percentuale":0.2355196456
+    "valore_totale":997.3133476535,
+    "rendimento_percentuale":1.3560726093,
+    "rendimento_netto_percentuale":0.2355194281
   },
   {
     "Date":"2025-06-07",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":997.9909955792,
-    "rendimento_percentuale":1.424941368,
-    "rendimento_netto_percentuale":0.3036268007
+    "valore_totale":997.9909934153,
+    "rendimento_percentuale":1.4249411481,
+    "rendimento_netto_percentuale":0.3036265832
   },
   {
     "Date":"2025-06-08",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":998.9411912219,
-    "rendimento_percentuale":1.52150891,
-    "rendimento_netto_percentuale":0.3991267296
+    "valore_totale":998.941189058,
+    "rendimento_percentuale":1.5215086901,
+    "rendimento_netto_percentuale":0.3991265122
   },
   {
     "Date":"2025-06-09",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":1009.9500786282,
-    "rendimento_percentuale":2.640332391,
-    "rendimento_netto_percentuale":1.5055809349
+    "valore_totale":1009.9500863407,
+    "rendimento_percentuale":2.6403331749,
+    "rendimento_netto_percentuale":1.5055817101
   },
   {
     "Date":"2025-06-10",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":1010.0737918555,
-    "rendimento_percentuale":2.6529052568,
-    "rendimento_netto_percentuale":1.5180148
+    "valore_totale":1010.0738190779,
+    "rendimento_percentuale":2.6529080234,
+    "rendimento_netto_percentuale":1.518017536
   },
   {
     "Date":"2025-06-11",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":1006.5572837549,
-    "rendimento_percentuale":2.2955256517,
-    "rendimento_netto_percentuale":1.1645862443
+    "valore_totale":1006.557282515,
+    "rendimento_percentuale":2.2955255257,
+    "rendimento_netto_percentuale":1.1645861197
   },
   {
     "Date":"2025-06-12",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":995.4696595783,
-    "rendimento_percentuale":1.1687002224,
-    "rendimento_netto_percentuale":0.0502185572
+    "valore_totale":995.4696500912,
+    "rendimento_percentuale":1.1686992582,
+    "rendimento_netto_percentuale":0.0502176037
   },
   {
     "Date":"2025-06-13",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":987.1043007722,
-    "rendimento_percentuale":0.3185362127,
-    "rendimento_netto_percentuale":-0.790546371
+    "valore_totale":987.1042937578,
+    "rendimento_percentuale":0.3185354998,
+    "rendimento_netto_percentuale":-0.790547076
   },
   {
     "Date":"2025-06-14",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":986.5737499696,
-    "rendimento_percentuale":0.2646168043,
-    "rendimento_netto_percentuale":-0.8438696675
+    "valore_totale":986.5737429552,
+    "rendimento_percentuale":0.2646160915,
+    "rendimento_netto_percentuale":-0.8438703725
   },
   {
     "Date":"2025-06-15",
     "capitale_versato":983.97,
     "costo_totale":994.97,
-    "valore_totale":987.4001447917,
-    "rendimento_percentuale":0.3486025785,
-    "rendimento_netto_percentuale":-0.7608124072
+    "valore_totale":987.4001377773,
+    "rendimento_percentuale":0.3486018656,
+    "rendimento_netto_percentuale":-0.7608131122
   },
   {
     "Date":"2025-06-16",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1062.1918119838,
-    "rendimento_percentuale":2.0386574045,
-    "rendimento_netto_percentuale":0.9716828411
+    "valore_totale":1062.1918231843,
+    "rendimento_percentuale":2.0386584805,
+    "rendimento_netto_percentuale":0.9716839058
   },
   {
     "Date":"2025-06-17",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1054.2435338307,
-    "rendimento_percentuale":1.2751120427,
-    "rendimento_netto_percentuale":0.2161215463
+    "valore_totale":1054.243528106,
+    "rendimento_percentuale":1.2751114927,
+    "rendimento_netto_percentuale":0.2161210021
   },
   {
     "Date":"2025-06-18",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1057.3167614396,
-    "rendimento_percentuale":1.5703393412,
-    "rendimento_netto_percentuale":0.5082617793
+    "valore_totale":1057.3167573043,
+    "rendimento_percentuale":1.5703389439,
+    "rendimento_netto_percentuale":0.5082613862
   },
   {
     "Date":"2025-06-19",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1050.5679868018,
-    "rendimento_percentuale":0.9220233822,
-    "rendimento_netto_percentuale":-0.1332750172
+    "valore_totale":1050.5679826647,
+    "rendimento_percentuale":0.9220229848,
+    "rendimento_netto_percentuale":-0.1332754105
   },
   {
     "Date":"2025-06-20",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1052.6794158771,
-    "rendimento_percentuale":1.124856228,
-    "rendimento_netto_percentuale":0.0674368924
+    "valore_totale":1052.6794046339,
+    "rendimento_percentuale":1.124855148,
+    "rendimento_netto_percentuale":0.0674358236
   },
   {
     "Date":"2025-06-21",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1051.4584621688,
-    "rendimento_percentuale":1.0075662285,
-    "rendimento_netto_percentuale":-0.0486266558
+    "valore_totale":1051.4584509256,
+    "rendimento_percentuale":1.0075651484,
+    "rendimento_netto_percentuale":-0.0486277246
   },
   {
     "Date":"2025-06-22",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1050.5639518264,
-    "rendimento_percentuale":0.9216357653,
-    "rendimento_netto_percentuale":-0.1336585809
+    "valore_totale":1050.5639405832,
+    "rendimento_percentuale":0.9216346853,
+    "rendimento_netto_percentuale":-0.1336596497
   },
   {
     "Date":"2025-06-23",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1056.1283668333,
-    "rendimento_percentuale":1.4561771072,
-    "rendimento_netto_percentuale":0.395293291
+    "valore_totale":1056.1283523761,
+    "rendimento_percentuale":1.4561757184,
+    "rendimento_netto_percentuale":0.3952919167
   },
   {
     "Date":"2025-06-24",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1071.0671143954,
-    "rendimento_percentuale":2.8912566544,
-    "rendimento_netto_percentuale":1.8153668256
+    "valore_totale":1071.0671083453,
+    "rendimento_percentuale":2.8912560732,
+    "rendimento_netto_percentuale":1.8153662505
   },
   {
     "Date":"2025-06-25",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1075.9536511159,
-    "rendimento_percentuale":3.3606781287,
-    "rendimento_netto_percentuale":2.2798797604
+    "valore_totale":1075.9536549864,
+    "rendimento_percentuale":3.3606785005,
+    "rendimento_netto_percentuale":2.2798801284
   },
   {
     "Date":"2025-06-26",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1074.3053671382,
-    "rendimento_percentuale":3.2023369682,
-    "rendimento_netto_percentuale":2.1231943058
+    "valore_totale":1074.3053687136,
+    "rendimento_percentuale":3.2023371196,
+    "rendimento_netto_percentuale":2.1231944555
   },
   {
     "Date":"2025-06-27",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1079.7395234308,
-    "rendimento_percentuale":3.7243651047,
-    "rendimento_netto_percentuale":2.6397638175
+    "valore_totale":1079.7395259211,
+    "rendimento_percentuale":3.724365344,
+    "rendimento_netto_percentuale":2.6397640542
   },
   {
     "Date":"2025-06-28",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1080.7934069521,
-    "rendimento_percentuale":3.8256056325,
-    "rendimento_netto_percentuale":2.7399457163
+    "valore_totale":1080.7934094424,
+    "rendimento_percentuale":3.8256058717,
+    "rendimento_netto_percentuale":2.7399459531
   },
   {
     "Date":"2025-06-29",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1081.4327454916,
-    "rendimento_percentuale":3.8870232083,
-    "rendimento_netto_percentuale":2.8007210749
+    "valore_totale":1081.4327479819,
+    "rendimento_percentuale":3.8870234475,
+    "rendimento_netto_percentuale":2.8007213116
   },
   {
     "Date":"2025-06-30",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1077.6435413819,
-    "rendimento_percentuale":3.5230161659,
-    "rendimento_netto_percentuale":2.4405202983
+    "valore_totale":1077.643538226,
+    "rendimento_percentuale":3.5230158627,
+    "rendimento_netto_percentuale":2.4405199983
   },
   {
     "Date":"2025-07-01",
     "capitale_versato":1040.97,
     "costo_totale":1051.97,
-    "valore_totale":1062.1274513327,
-    "rendimento_percentuale":2.032474647,
-    "rendimento_netto_percentuale":0.965564734
+    "valore_totale":1062.127448647,
+    "rendimento_percentuale":2.032474389,
+    "rendimento_netto_percentuale":0.9655644787
   },
   {
     "Date":"2025-07-02",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1208.4756365775,
-    "rendimento_percentuale":3.3777565743,
-    "rendimento_netto_percentuale":2.4140574562
+    "valore_totale":1208.4756444067,
+    "rendimento_percentuale":3.377757244,
+    "rendimento_netto_percentuale":2.4140581197
   },
   {
     "Date":"2025-07-03",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1216.5491623928,
-    "rendimento_percentuale":4.0683977102,
-    "rendimento_netto_percentuale":3.0982603575
+    "valore_totale":1216.5491333062,
+    "rendimento_percentuale":4.068395222,
+    "rendimento_netto_percentuale":3.0982578925
   },
   {
     "Date":"2025-07-04",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1210.589050188,
-    "rendimento_percentuale":3.5585462825,
-    "rendimento_netto_percentuale":2.5931618224
+    "valore_totale":1210.5890223283,
+    "rendimento_percentuale":3.5585438993,
+    "rendimento_netto_percentuale":2.5931594614
   },
   {
     "Date":"2025-07-05",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1210.616393754,
-    "rendimento_percentuale":3.5608853586,
-    "rendimento_netto_percentuale":2.5954790934
+    "valore_totale":1210.6163658943,
+    "rendimento_percentuale":3.5608829754,
+    "rendimento_netto_percentuale":2.5954767324
   },
   {
     "Date":"2025-07-06",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1211.6602267992,
-    "rendimento_percentuale":3.6501789407,
-    "rendimento_netto_percentuale":2.6839402706
+    "valore_totale":1211.6601989395,
+    "rendimento_percentuale":3.6501765575,
+    "rendimento_netto_percentuale":2.6839379096
   },
   {
     "Date":"2025-07-07",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1208.3364338233,
-    "rendimento_percentuale":3.3658486234,
-    "rendimento_netto_percentuale":2.4022605127
+    "valore_totale":1208.3364205566,
+    "rendimento_percentuale":3.3658474886,
+    "rendimento_netto_percentuale":2.4022593884
   },
   {
     "Date":"2025-07-08",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1216.1111807499,
-    "rendimento_percentuale":4.0309310388,
-    "rendimento_netto_percentuale":3.0611429546
+    "valore_totale":1216.111189628,
+    "rendimento_percentuale":4.0309317982,
+    "rendimento_netto_percentuale":3.061143707
   },
   {
     "Date":"2025-07-09",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1225.9778195056,
-    "rendimento_percentuale":4.8749621045,
-    "rendimento_netto_percentuale":3.8973058675
+    "valore_totale":1225.9778138654,
+    "rendimento_percentuale":4.874961622,
+    "rendimento_netto_percentuale":3.8973053895
   },
   {
     "Date":"2025-07-10",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1237.7791577812,
-    "rendimento_percentuale":5.8844949727,
-    "rendimento_netto_percentuale":4.8974277563
+    "valore_totale":1237.7791519278,
+    "rendimento_percentuale":5.884494472,
+    "rendimento_netto_percentuale":4.8974272602
   },
   {
     "Date":"2025-07-11",
@@ -1947,57 +1947,57 @@
     "Date":"2025-07-14",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1242.7435847177,
-    "rendimento_percentuale":6.3091715684,
-    "rendimento_netto_percentuale":5.3181454688
+    "valore_totale":1242.7435815495,
+    "rendimento_percentuale":6.3091712974,
+    "rendimento_netto_percentuale":5.3181452003
   },
   {
     "Date":"2025-07-15",
     "capitale_versato":1168.99,
     "costo_totale":1179.99,
-    "valore_totale":1256.3954099015,
-    "rendimento_percentuale":7.4770023611,
-    "rendimento_netto_percentuale":6.4750896111
+    "valore_totale":1256.3954381056,
+    "rendimento_percentuale":7.4770047738,
+    "rendimento_netto_percentuale":6.4750920013
   },
   {
     "Date":"2025-07-16",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1288.966016188,
-    "rendimento_percentuale":7.4147298051,
-    "rendimento_netto_percentuale":6.4390305608
+    "valore_totale":1288.966021131,
+    "rendimento_percentuale":7.414730217,
+    "rendimento_netto_percentuale":6.439030969
   },
   {
     "Date":"2025-07-17",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1305.5000088346,
-    "rendimento_percentuale":8.7925740077,
-    "rendimento_netto_percentuale":7.804359147
+    "valore_totale":1305.5000158414,
+    "rendimento_percentuale":8.7925745916,
+    "rendimento_netto_percentuale":7.8043597256
   },
   {
     "Date":"2025-07-18",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1300.9063452499,
-    "rendimento_percentuale":8.4097655189,
-    "rendimento_netto_percentuale":7.4250278904
+    "valore_totale":1300.9063371733,
+    "rendimento_percentuale":8.4097648458,
+    "rendimento_netto_percentuale":7.4250272235
   },
   {
     "Date":"2025-07-19",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1300.9613825326,
-    "rendimento_percentuale":8.4143519973,
-    "rendimento_netto_percentuale":7.4295727077
+    "valore_totale":1300.961374456,
+    "rendimento_percentuale":8.4143513243,
+    "rendimento_netto_percentuale":7.4295720407
   },
   {
     "Date":"2025-07-20",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1301.3417692486,
-    "rendimento_percentuale":8.4460511545,
-    "rendimento_netto_percentuale":7.4609839263
+    "valore_totale":1301.341761172,
+    "rendimento_percentuale":8.4460504814,
+    "rendimento_netto_percentuale":7.4609832593
   },
   {
     "Date":"2025-07-21",
@@ -2011,161 +2011,161 @@
     "Date":"2025-07-22",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1293.4879917598,
-    "rendimento_percentuale":7.791564243,
-    "rendimento_netto_percentuale":6.8124420317
+    "valore_totale":1293.4879832539,
+    "rendimento_percentuale":7.7915635342,
+    "rendimento_netto_percentuale":6.8124413293
   },
   {
     "Date":"2025-07-23",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1301.7926502423,
-    "rendimento_percentuale":8.4836248837,
-    "rendimento_netto_percentuale":7.4982163554
+    "valore_totale":1301.7926646843,
+    "rendimento_percentuale":8.4836260872,
+    "rendimento_netto_percentuale":7.498217548
   },
   {
     "Date":"2025-07-24",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1301.4367125194,
-    "rendimento_percentuale":8.4539631596,
-    "rendimento_netto_percentuale":7.4688240629
+    "valore_totale":1301.4367083825,
+    "rendimento_percentuale":8.4539628149,
+    "rendimento_netto_percentuale":7.4688237213
   },
   {
     "Date":"2025-07-25",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1308.6956770244,
-    "rendimento_percentuale":9.0588819094,
-    "rendimento_netto_percentuale":8.068248047
+    "valore_totale":1308.6956932593,
+    "rendimento_percentuale":9.0588832623,
+    "rendimento_netto_percentuale":8.0682493876
   },
   {
     "Date":"2025-07-26",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1308.8757712906,
-    "rendimento_percentuale":9.07388989,
-    "rendimento_netto_percentuale":8.0831197029
+    "valore_totale":1308.8757875255,
+    "rendimento_percentuale":9.0738912429,
+    "rendimento_netto_percentuale":8.0831210436
   },
   {
     "Date":"2025-07-27",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1310.1597235418,
-    "rendimento_percentuale":9.1808868025,
-    "rendimento_netto_percentuale":8.1891447115
+    "valore_totale":1310.1597397766,
+    "rendimento_percentuale":9.1808881555,
+    "rendimento_netto_percentuale":8.1891460521
   },
   {
     "Date":"2025-07-28",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1324.8262981278,
-    "rendimento_percentuale":10.4031115366,
-    "rendimento_netto_percentuale":9.4002673951
+    "valore_totale":1324.8263082264,
+    "rendimento_percentuale":10.4031123781,
+    "rendimento_netto_percentuale":9.400268229
   },
   {
     "Date":"2025-07-29",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1340.9771988578,
-    "rendimento_percentuale":11.7490311467,
-    "rendimento_netto_percentuale":10.7339613752
+    "valore_totale":1340.9772019721,
+    "rendimento_percentuale":11.7490314063,
+    "rendimento_netto_percentuale":10.7339616324
   },
   {
     "Date":"2025-07-30",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1356.5128032333,
-    "rendimento_percentuale":13.0436756334,
-    "rendimento_netto_percentuale":12.0168459883
+    "valore_totale":1356.5128197342,
+    "rendimento_percentuale":13.0436770085,
+    "rendimento_netto_percentuale":12.0168473509
   },
   {
     "Date":"2025-07-31",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1349.5210469475,
-    "rendimento_percentuale":12.4610244208,
-    "rendimento_netto_percentuale":11.4394872747
+    "valore_totale":1349.5210432203,
+    "rendimento_percentuale":12.4610241102,
+    "rendimento_netto_percentuale":11.4394869669
   },
   {
     "Date":"2025-08-01",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1312.5317906652,
-    "rendimento_percentuale":9.3785607101,
-    "rendimento_netto_percentuale":8.3850230526
+    "valore_totale":1312.5317999516,
+    "rendimento_percentuale":9.378561484,
+    "rendimento_netto_percentuale":8.3850238195
   },
   {
     "Date":"2025-08-02",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1310.2770598125,
-    "rendimento_percentuale":9.1906649066,
-    "rendimento_netto_percentuale":8.1988339964
+    "valore_totale":1310.2770690988,
+    "rendimento_percentuale":9.1906656805,
+    "rendimento_netto_percentuale":8.1988347632
   },
   {
     "Date":"2025-08-03",
     "capitale_versato":1199.99,
     "costo_totale":1210.99,
-    "valore_totale":1312.6411392048,
-    "rendimento_percentuale":9.3876731643,
-    "rendimento_netto_percentuale":8.3940527341
+    "valore_totale":1312.6411484911,
+    "rendimento_percentuale":9.3876739382,
+    "rendimento_netto_percentuale":8.3940535009
   },
   {
     "Date":"2025-08-04",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1475.8890517475,
-    "rendimento_percentuale":9.7298963396,
-    "rendimento_netto_percentuale":8.8397701913
+    "valore_totale":1475.8890606126,
+    "rendimento_percentuale":9.7298969988,
+    "rendimento_netto_percentuale":8.839770845
   },
   {
     "Date":"2025-08-05",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1470.6896009053,
-    "rendimento_percentuale":9.3433258171,
-    "rendimento_netto_percentuale":8.456335519
+    "valore_totale":1470.6895983338,
+    "rendimento_percentuale":9.3433256259,
+    "rendimento_netto_percentuale":8.4563353294
   },
   {
     "Date":"2025-08-06",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1464.5151311293,
-    "rendimento_percentuale":8.8842642585,
-    "rendimento_netto_percentuale":8.0009978562
+    "valore_totale":1464.5151281787,
+    "rendimento_percentuale":8.8842640391,
+    "rendimento_netto_percentuale":8.0009976386
   },
   {
     "Date":"2025-08-07",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1480.0949668851,
-    "rendimento_percentuale":10.042599135,
-    "rendimento_netto_percentuale":9.1499363494
+    "valore_totale":1480.0949635326,
+    "rendimento_percentuale":10.0425988857,
+    "rendimento_netto_percentuale":9.1499361022
   },
   {
     "Date":"2025-08-08",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1485.9944457326,
-    "rendimento_percentuale":10.4812155754,
-    "rendimento_netto_percentuale":9.5849947444
+    "valore_totale":1485.9944439084,
+    "rendimento_percentuale":10.4812154398,
+    "rendimento_netto_percentuale":9.5849946098
   },
   {
     "Date":"2025-08-09",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1485.6564456477,
-    "rendimento_percentuale":10.4560858313,
-    "rendimento_netto_percentuale":9.5600688521
+    "valore_totale":1485.6564438235,
+    "rendimento_percentuale":10.4560856956,
+    "rendimento_netto_percentuale":9.5600687175
   },
   {
     "Date":"2025-08-10",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1486.3576200909,
-    "rendimento_percentuale":10.5082169849,
-    "rendimento_netto_percentuale":9.6117771191
+    "valore_totale":1486.3576182667,
+    "rendimento_percentuale":10.5082168493,
+    "rendimento_netto_percentuale":9.6117769846
   },
   {
     "Date":"2025-08-11",
@@ -2179,57 +2179,57 @@
     "Date":"2025-08-12",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1496.9755762155,
-    "rendimento_percentuale":11.2976443633,
-    "rendimento_netto_percentuale":10.3948006825
+    "valore_totale":1496.9755848202,
+    "rendimento_percentuale":11.2976450031,
+    "rendimento_netto_percentuale":10.3948013171
   },
   {
     "Date":"2025-08-13",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1511.5431251776,
-    "rendimento_percentuale":12.3807174003,
-    "rendimento_netto_percentuale":11.4690878584
+    "valore_totale":1511.5431270017,
+    "rendimento_percentuale":12.3807175359,
+    "rendimento_netto_percentuale":11.4690879929
   },
   {
     "Date":"2025-08-14",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1508.503555704,
-    "rendimento_percentuale":12.1547304653,
-    "rendimento_netto_percentuale":11.2449341237
+    "valore_totale":1508.5035807093,
+    "rendimento_percentuale":12.1547323244,
+    "rendimento_netto_percentuale":11.2449359677
   },
   {
     "Date":"2025-08-15",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1505.3666782155,
-    "rendimento_percentuale":11.9215088412,
-    "rendimento_netto_percentuale":11.0136043875
+    "valore_totale":1505.366713635,
+    "rendimento_percentuale":11.9215114746,
+    "rendimento_netto_percentuale":11.0136069995
   },
   {
     "Date":"2025-08-16",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1505.9319527279,
-    "rendimento_percentuale":11.963536061,
-    "rendimento_netto_percentuale":11.0552906836
+    "valore_totale":1505.9319881475,
+    "rendimento_percentuale":11.9635386944,
+    "rendimento_netto_percentuale":11.0552932956
   },
   {
     "Date":"2025-08-17",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1505.8459389631,
-    "rendimento_percentuale":11.9571410807,
-    "rendimento_netto_percentuale":11.0489475792
+    "valore_totale":1505.8459743827,
+    "rendimento_percentuale":11.9571437141,
+    "rendimento_netto_percentuale":11.0489501912
   },
   {
     "Date":"2025-08-18",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1502.5476229107,
-    "rendimento_percentuale":11.7119167678,
-    "rendimento_netto_percentuale":10.8057125198
+    "valore_totale":1502.5476294977,
+    "rendimento_percentuale":11.7119172576,
+    "rendimento_netto_percentuale":10.8057130055
   },
   {
     "Date":"2025-08-19",
@@ -2243,129 +2243,129 @@
     "Date":"2025-08-20",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1484.5170007338,
-    "rendimento_percentuale":10.371369997,
-    "rendimento_netto_percentuale":9.4760402305
+    "valore_totale":1484.5170518526,
+    "rendimento_percentuale":10.3713737976,
+    "rendimento_netto_percentuale":9.4760440003
   },
   {
     "Date":"2025-08-21",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1485.7737302486,
-    "rendimento_percentuale":10.4648057463,
-    "rendimento_netto_percentuale":9.5687180313
+    "valore_totale":1485.773718321,
+    "rendimento_percentuale":10.4648048595,
+    "rendimento_netto_percentuale":9.5687171517
   },
   {
     "Date":"2025-08-22",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1505.3341790195,
-    "rendimento_percentuale":11.91909258,
-    "rendimento_netto_percentuale":11.011207727
+    "valore_totale":1505.3341398716,
+    "rendimento_percentuale":11.9190896694,
+    "rendimento_netto_percentuale":11.01120484
   },
   {
     "Date":"2025-08-23",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1504.8857843137,
-    "rendimento_percentuale":11.8857551794,
-    "rendimento_netto_percentuale":10.9781407585
+    "valore_totale":1504.8857451658,
+    "rendimento_percentuale":11.8857522688,
+    "rendimento_netto_percentuale":10.9781378716
   },
   {
     "Date":"2025-08-24",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1504.3651547913,
-    "rendimento_percentuale":11.8470472403,
-    "rendimento_netto_percentuale":10.9397468173
+    "valore_totale":1504.3651156434,
+    "rendimento_percentuale":11.8470443297,
+    "rendimento_netto_percentuale":10.9397439303
   },
   {
     "Date":"2025-08-25",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1495.4285556838,
-    "rendimento_percentuale":11.1826259597,
-    "rendimento_netto_percentuale":10.2807153054
+    "valore_totale":1495.4285288927,
+    "rendimento_percentuale":11.1826239679,
+    "rendimento_netto_percentuale":10.2807133297
   },
   {
     "Date":"2025-08-26",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1501.0853474166,
-    "rendimento_percentuale":11.6031990169,
-    "rendimento_netto_percentuale":10.6978766845
+    "valore_totale":1501.0853510832,
+    "rendimento_percentuale":11.6031992895,
+    "rendimento_netto_percentuale":10.6978769549
   },
   {
     "Date":"2025-08-27",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1500.2677645343,
-    "rendimento_percentuale":11.5424130893,
-    "rendimento_netto_percentuale":10.6375838509
+    "valore_totale":1500.2677653714,
+    "rendimento_percentuale":11.5424131516,
+    "rendimento_netto_percentuale":10.6375839126
   },
   {
     "Date":"2025-08-28",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1500.6177096614,
-    "rendimento_percentuale":11.5684309275,
-    "rendimento_netto_percentuale":10.663390633
+    "valore_totale":1500.6177138431,
+    "rendimento_percentuale":11.5684312384,
+    "rendimento_netto_percentuale":10.6633909414
   },
   {
     "Date":"2025-08-29",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1480.1288134731,
-    "rendimento_percentuale":10.0451155725,
-    "rendimento_netto_percentuale":9.1524323736
+    "valore_totale":1480.1288056566,
+    "rendimento_percentuale":10.0451149913,
+    "rendimento_netto_percentuale":9.1524317972
   },
   {
     "Date":"2025-08-30",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1480.0380315158,
-    "rendimento_percentuale":10.0383660849,
-    "rendimento_netto_percentuale":9.1457376378
+    "valore_totale":1480.0380236992,
+    "rendimento_percentuale":10.0383655038,
+    "rendimento_netto_percentuale":9.1457370613
   },
   {
     "Date":"2025-08-31",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1479.3508325621,
-    "rendimento_percentuale":9.9872739857,
-    "rendimento_netto_percentuale":9.0950599963
+    "valore_totale":1479.3508247455,
+    "rendimento_percentuale":9.9872734045,
+    "rendimento_netto_percentuale":9.0950594199
   },
   {
     "Date":"2025-09-01",
     "capitale_versato":1345.02,
     "costo_totale":1356.02,
-    "valore_totale":1482.3835548369,
-    "rendimento_percentuale":10.2127518429,
-    "rendimento_netto_percentuale":9.3187087828
+    "valore_totale":1482.3835457713,
+    "rendimento_percentuale":10.2127511689,
+    "rendimento_netto_percentuale":9.3187081143
   },
   {
     "Date":"2025-09-02",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1590.8299049257,
-    "rendimento_percentuale":8.5875895841,
-    "rendimento_netto_percentuale":7.7783434456
+    "valore_totale":1590.8299127245,
+    "rendimento_percentuale":8.5875901165,
+    "rendimento_netto_percentuale":7.778343974
   },
   {
     "Date":"2025-09-03",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1598.7808057414,
-    "rendimento_percentuale":9.1303057802,
-    "rendimento_netto_percentuale":8.3170150636
+    "valore_totale":1598.7808234899,
+    "rendimento_percentuale":9.1303069917,
+    "rendimento_netto_percentuale":8.317016266
   },
   {
     "Date":"2025-09-04",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1603.0764505321,
-    "rendimento_percentuale":9.4235198517,
-    "rendimento_netto_percentuale":8.608043965
+    "valore_totale":1603.0764490792,
+    "rendimento_percentuale":9.4235197526,
+    "rendimento_netto_percentuale":8.6080438666
   },
   {
     "Date":"2025-09-05",
@@ -2395,73 +2395,73 @@
     "Date":"2025-09-08",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1590.9493490033,
-    "rendimento_percentuale":8.5957426522,
-    "rendimento_netto_percentuale":7.7864357531
+    "valore_totale":1590.9493789068,
+    "rendimento_percentuale":8.5957446934,
+    "rendimento_netto_percentuale":7.7864377791
   },
   {
     "Date":"2025-09-09",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1599.616548074,
-    "rendimento_percentuale":9.1873522596,
-    "rendimento_netto_percentuale":8.3736364056
+    "valore_totale":1599.6165256561,
+    "rendimento_percentuale":9.1873507294,
+    "rendimento_netto_percentuale":8.3736348868
   },
   {
     "Date":"2025-09-10",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1618.4941119333,
-    "rendimento_percentuale":10.4759055804,
-    "rendimento_netto_percentuale":9.6525868168
+    "valore_totale":1618.4941140965,
+    "rendimento_percentuale":10.475905728,
+    "rendimento_netto_percentuale":9.6525869634
   },
   {
     "Date":"2025-09-11",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1625.0767641875,
-    "rendimento_percentuale":10.9252272452,
-    "rendimento_netto_percentuale":10.0985599238
+    "valore_totale":1625.0767723959,
+    "rendimento_percentuale":10.9252278055,
+    "rendimento_netto_percentuale":10.0985604799
   },
   {
     "Date":"2025-09-12",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1633.3645906736,
-    "rendimento_percentuale":11.4909414666,
-    "rendimento_netto_percentuale":10.6600581749
+    "valore_totale":1633.3645819921,
+    "rendimento_percentuale":11.490940874,
+    "rendimento_netto_percentuale":10.6600575868
   },
   {
     "Date":"2025-09-13",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1633.4696687852,
-    "rendimento_percentuale":11.498113936,
-    "rendimento_netto_percentuale":10.6671771917
+    "valore_totale":1633.4696601037,
+    "rendimento_percentuale":11.4981133434,
+    "rendimento_netto_percentuale":10.6671766036
   },
   {
     "Date":"2025-09-14",
     "capitale_versato":1465.02,
     "costo_totale":1476.02,
-    "valore_totale":1632.4616583933,
-    "rendimento_percentuale":11.4293087052,
-    "rendimento_netto_percentuale":10.5988847301
+    "valore_totale":1632.4616497118,
+    "rendimento_percentuale":11.4293081126,
+    "rendimento_netto_percentuale":10.5988841419
   },
   {
     "Date":"2025-09-15",
     "capitale_versato":1481.02,
     "costo_totale":1492.02,
-    "valore_totale":1657.9851418826,
-    "rendimento_percentuale":11.9488691498,
-    "rendimento_netto_percentuale":11.1235199181
+    "valore_totale":1657.9851281613,
+    "rendimento_percentuale":11.9488682233,
+    "rendimento_netto_percentuale":11.1235189985
   },
   {
     "Date":"2025-09-16",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1686.2779881699,
-    "rendimento_percentuale":10.7891928157,
-    "rendimento_netto_percentuale":9.9942590747
+    "valore_totale":1686.2779875291,
+    "rendimento_percentuale":10.7891927735,
+    "rendimento_netto_percentuale":9.9942590329
   },
   {
     "Date":"2025-09-17",
@@ -2475,265 +2475,265 @@
     "Date":"2025-09-18",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1688.0809681203,
-    "rendimento_percentuale":10.9076493778,
-    "rendimento_netto_percentuale":10.1118656883
+    "valore_totale":1688.0809868771,
+    "rendimento_percentuale":10.9076506102,
+    "rendimento_netto_percentuale":10.1118669117
   },
   {
     "Date":"2025-09-19",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1690.235798528,
-    "rendimento_percentuale":11.0492226672,
-    "rendimento_netto_percentuale":10.252423162
+    "valore_totale":1690.235803598,
+    "rendimento_percentuale":11.0492230003,
+    "rendimento_netto_percentuale":10.2524234928
   },
   {
     "Date":"2025-09-20",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1690.1932131591,
-    "rendimento_percentuale":11.04642479,
-    "rendimento_netto_percentuale":10.2496453602
+    "valore_totale":1690.193218229,
+    "rendimento_percentuale":11.0464251231,
+    "rendimento_netto_percentuale":10.2496456909
   },
   {
     "Date":"2025-09-21",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1689.8860445564,
-    "rendimento_percentuale":11.02624368,
-    "rendimento_netto_percentuale":10.2296090536
+    "valore_totale":1689.8860496264,
+    "rendimento_percentuale":11.0262440131,
+    "rendimento_netto_percentuale":10.2296093843
   },
   {
     "Date":"2025-09-22",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1699.5575628706,
-    "rendimento_percentuale":11.6616666144,
-    "rendimento_netto_percentuale":10.8604727063
+    "valore_totale":1699.5575524922,
+    "rendimento_percentuale":11.6616659325,
+    "rendimento_netto_percentuale":10.8604720293
   },
   {
     "Date":"2025-09-23",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1695.2957985414,
-    "rendimento_percentuale":11.3816668555,
-    "rendimento_netto_percentuale":10.5824819995
+    "valore_totale":1695.2957766095,
+    "rendimento_percentuale":11.3816654146,
+    "rendimento_netto_percentuale":10.5824805689
   },
   {
     "Date":"2025-09-24",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1697.6293759914,
-    "rendimento_percentuale":11.5349839028,
-    "rendimento_netto_percentuale":10.7346989675
+    "valore_totale":1697.6293714019,
+    "rendimento_percentuale":11.5349836013,
+    "rendimento_netto_percentuale":10.7346986681
   },
   {
     "Date":"2025-09-25",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1693.6666306742,
-    "rendimento_percentuale":11.2746298224,
-    "rendimento_netto_percentuale":10.4762129776
+    "valore_totale":1693.6666122836,
+    "rendimento_percentuale":11.2746286141,
+    "rendimento_netto_percentuale":10.476211778
   },
   {
     "Date":"2025-09-26",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1703.9415055886,
-    "rendimento_percentuale":11.9496935462,
-    "rendimento_netto_percentuale":11.1464329895
+    "valore_totale":1703.9415043326,
+    "rendimento_percentuale":11.9496934636,
+    "rendimento_netto_percentuale":11.1464329076
   },
   {
     "Date":"2025-09-27",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1704.0092299857,
-    "rendimento_percentuale":11.9541430683,
-    "rendimento_netto_percentuale":11.1508505855
+    "valore_totale":1704.0092287298,
+    "rendimento_percentuale":11.9541429858,
+    "rendimento_netto_percentuale":11.1508505036
   },
   {
     "Date":"2025-09-28",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1705.7282156646,
-    "rendimento_percentuale":12.0670811706,
-    "rendimento_netto_percentuale":11.2629783351
+    "valore_totale":1705.7282144086,
+    "rendimento_percentuale":12.067081088,
+    "rendimento_netto_percentuale":11.2629782532
   },
   {
     "Date":"2025-09-29",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1712.6742811954,
-    "rendimento_percentuale":12.5234406788,
-    "rendimento_netto_percentuale":11.7160633762
+    "valore_totale":1712.6742759203,
+    "rendimento_percentuale":12.5234403322,
+    "rendimento_netto_percentuale":11.7160630321
   },
   {
     "Date":"2025-09-30",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1715.9226423822,
-    "rendimento_percentuale":12.736859413,
-    "rendimento_netto_percentuale":11.9279507901
+    "valore_totale":1715.9226531466,
+    "rendimento_percentuale":12.7368601203,
+    "rendimento_netto_percentuale":11.9279514922
   },
   {
     "Date":"2025-10-01",
     "capitale_versato":1522.06,
     "costo_totale":1533.06,
-    "valore_totale":1733.119135983,
-    "rendimento_percentuale":13.8666764768,
-    "rendimento_netto_percentuale":13.0496611994
+    "valore_totale":1733.1191412457,
+    "rendimento_percentuale":13.8666768226,
+    "rendimento_netto_percentuale":13.0496615426
   },
   {
     "Date":"2025-10-02",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1886.4588408882,
-    "rendimento_percentuale":12.9507856067,
-    "rendimento_netto_percentuale":12.2117371867
+    "valore_totale":1886.4588226811,
+    "rendimento_percentuale":12.9507845165,
+    "rendimento_netto_percentuale":12.2117361037
   },
   {
     "Date":"2025-10-03",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1884.588874766,
-    "rendimento_percentuale":12.8388223144,
-    "rendimento_netto_percentuale":12.1005064816
+    "valore_totale":1884.5888643771,
+    "rendimento_percentuale":12.8388216924,
+    "rendimento_netto_percentuale":12.1005058636
   },
   {
     "Date":"2025-10-04",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1883.7061910583,
-    "rendimento_percentuale":12.785972066,
-    "rendimento_netto_percentuale":12.0480020378
+    "valore_totale":1883.7061806694,
+    "rendimento_percentuale":12.785971444,
+    "rendimento_netto_percentuale":12.0480014198
   },
   {
     "Date":"2025-10-05",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1884.2513850529,
-    "rendimento_percentuale":12.8186152855,
-    "rendimento_netto_percentuale":12.0804316694
+    "valore_totale":1884.251374664,
+    "rendimento_percentuale":12.8186146635,
+    "rendimento_netto_percentuale":12.0804310514
   },
   {
     "Date":"2025-10-06",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1928.2003849879,
-    "rendimento_percentuale":15.4500398158,
-    "rendimento_netto_percentuale":14.6946385227
+    "valore_totale":1928.2004171221,
+    "rendimento_percentuale":15.4500417398,
+    "rendimento_netto_percentuale":14.6946404341
   },
   {
     "Date":"2025-10-07",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1930.4653089131,
-    "rendimento_percentuale":15.5856510103,
-    "rendimento_netto_percentuale":14.8293623994
+    "valore_totale":1930.4653076235,
+    "rendimento_percentuale":15.5856509331,
+    "rendimento_netto_percentuale":14.8293623227
   },
   {
     "Date":"2025-10-08",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1973.761325954,
-    "rendimento_percentuale":18.1779785143,
-    "rendimento_netto_percentuale":17.4047280422
+    "valore_totale":1973.7613076805,
+    "rendimento_percentuale":18.1779774202,
+    "rendimento_netto_percentuale":17.4047269552
   },
   {
     "Date":"2025-10-09",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1969.6542983203,
-    "rendimento_percentuale":17.9320722757,
-    "rendimento_netto_percentuale":17.160430793
+    "valore_totale":1969.6543054851,
+    "rendimento_percentuale":17.9320727047,
+    "rendimento_netto_percentuale":17.1604312192
   },
   {
     "Date":"2025-10-10",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1914.3756435964,
-    "rendimento_percentuale":14.6222902953,
-    "rendimento_netto_percentuale":13.8723050511
+    "valore_totale":1914.375628532,
+    "rendimento_percentuale":14.6222893934,
+    "rendimento_netto_percentuale":13.872304155
   },
   {
     "Date":"2025-10-11",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1913.1256597695,
-    "rendimento_percentuale":14.5474481349,
-    "rendimento_netto_percentuale":13.7979525904
+    "valore_totale":1913.1256447052,
+    "rendimento_percentuale":14.5474472329,
+    "rendimento_netto_percentuale":13.7979516944
   },
   {
     "Date":"2025-10-12",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1917.2252409576,
-    "rendimento_percentuale":14.7929085212,
-    "rendimento_netto_percentuale":14.0418069046
+    "valore_totale":1917.2252258933,
+    "rendimento_percentuale":14.7929076192,
+    "rendimento_netto_percentuale":14.0418060085
   },
   {
     "Date":"2025-10-13",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1938.1280264146,
-    "rendimento_percentuale":16.0444524126,
-    "rendimento_netto_percentuale":15.2851618177
+    "valore_totale":1938.1280101538,
+    "rendimento_percentuale":16.044451439,
+    "rendimento_netto_percentuale":15.2851608505
   },
   {
     "Date":"2025-10-14",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1929.368140361,
-    "rendimento_percentuale":15.5199585885,
-    "rendimento_netto_percentuale":14.7640998097
+    "valore_totale":1929.3681533694,
+    "rendimento_percentuale":15.5199593673,
+    "rendimento_netto_percentuale":14.7641005835
   },
   {
     "Date":"2025-10-15",
     "capitale_versato":1670.16,
     "costo_totale":1681.16,
-    "valore_totale":1951.6102313801,
-    "rendimento_percentuale":16.8516927348,
-    "rendimento_netto_percentuale":16.0871202848
+    "valore_totale":1951.6102043672,
+    "rendimento_percentuale":16.8516911174,
+    "rendimento_netto_percentuale":16.087118678
   },
   {
     "Date":"2025-10-16",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1958.678953835,
-    "rendimento_percentuale":16.5734612837,
-    "rendimento_netto_percentuale":15.8152419767
+    "valore_totale":1958.6789463996,
+    "rendimento_percentuale":16.5734608412,
+    "rendimento_netto_percentuale":15.8152415371
   },
   {
     "Date":"2025-10-17",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1942.5997949522,
-    "rendimento_percentuale":15.6164881147,
-    "rendimento_netto_percentuale":14.8644931707
+    "valore_totale":1942.599803226,
+    "rendimento_percentuale":15.6164886071,
+    "rendimento_netto_percentuale":14.8644936599
   },
   {
     "Date":"2025-10-18",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1943.8068926027,
-    "rendimento_percentuale":15.6883301851,
-    "rendimento_netto_percentuale":14.9358679645
+    "valore_totale":1943.8069008765,
+    "rendimento_percentuale":15.6883306775,
+    "rendimento_netto_percentuale":14.9358684537
   },
   {
     "Date":"2025-10-19",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1944.5082988738,
-    "rendimento_percentuale":15.7300753402,
-    "rendimento_netto_percentuale":14.9773416
+    "valore_totale":1944.5083071476,
+    "rendimento_percentuale":15.7300758326,
+    "rendimento_netto_percentuale":14.9773420893
   },
   {
     "Date":"2025-10-20",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1977.9885068837,
-    "rendimento_percentuale":17.7226957871,
-    "rendimento_netto_percentuale":16.9570016074
+    "valore_totale":1977.9885166862,
+    "rendimento_percentuale":17.7226963705,
+    "rendimento_netto_percentuale":16.957002187
   },
   {
     "Date":"2025-10-21",
@@ -2747,337 +2747,337 @@
     "Date":"2025-10-22",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1957.4045003164,
-    "rendimento_percentuale":16.4976104366,
-    "rendimento_netto_percentuale":15.7398844801
+    "valore_totale":1957.4045054928,
+    "rendimento_percentuale":16.4976107447,
+    "rendimento_netto_percentuale":15.7398847862
   },
   {
     "Date":"2025-10-23",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1972.7609202075,
-    "rendimento_percentuale":17.4115688043,
-    "rendimento_netto_percentuale":16.6478982626
+    "valore_totale":1972.7609118865,
+    "rendimento_percentuale":17.4115683091,
+    "rendimento_netto_percentuale":16.6478977706
   },
   {
     "Date":"2025-10-24",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1993.1069626445,
-    "rendimento_percentuale":18.6224913936,
-    "rendimento_netto_percentuale":17.8509447463
+    "valore_totale":1993.1069411793,
+    "rendimento_percentuale":18.6224901161,
+    "rendimento_netto_percentuale":17.8509434771
   },
   {
     "Date":"2025-10-25",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1994.0886535179,
-    "rendimento_percentuale":18.6809180708,
-    "rendimento_netto_percentuale":17.9089914037
+    "valore_totale":1994.0886320527,
+    "rendimento_percentuale":18.6809167933,
+    "rendimento_netto_percentuale":17.9089901344
   },
   {
     "Date":"2025-10-26",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":1995.7463971524,
-    "rendimento_percentuale":18.7795809543,
-    "rendimento_netto_percentuale":18.0070125622
+    "valore_totale":1995.7463756872,
+    "rendimento_percentuale":18.7795796768,
+    "rendimento_netto_percentuale":18.0070112929
   },
   {
     "Date":"2025-10-27",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2020.8795968386,
-    "rendimento_percentuale":20.2754177656,
-    "rendimento_netto_percentuale":19.4931201234
+    "valore_totale":2020.8796220454,
+    "rendimento_percentuale":20.2754192658,
+    "rendimento_netto_percentuale":19.4931216138
   },
   {
     "Date":"2025-10-28",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2026.1412240557,
-    "rendimento_percentuale":20.5885707177,
-    "rendimento_netto_percentuale":19.8042362602
+    "valore_totale":2026.1412215438,
+    "rendimento_percentuale":20.5885705682,
+    "rendimento_netto_percentuale":19.8042361116
   },
   {
     "Date":"2025-10-29",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2040.6412107143,
-    "rendimento_percentuale":21.4515572883,
-    "rendimento_netto_percentuale":20.6616097773
+    "valore_totale":2040.6411945828,
+    "rendimento_percentuale":21.4515563282,
+    "rendimento_netto_percentuale":20.6616088234
   },
   {
     "Date":"2025-10-30",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2024.8440918064,
-    "rendimento_percentuale":20.5113701148,
-    "rendimento_netto_percentuale":19.7275377869
+    "valore_totale":2024.8440969815,
+    "rendimento_percentuale":20.5113704228,
+    "rendimento_netto_percentuale":19.7275380929
   },
   {
     "Date":"2025-10-31",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2027.5620577661,
-    "rendimento_percentuale":20.6731335825,
-    "rendimento_netto_percentuale":19.8882491096
+    "valore_totale":2027.5620504036,
+    "rendimento_percentuale":20.6731331443,
+    "rendimento_netto_percentuale":19.8882486742
   },
   {
     "Date":"2025-11-01",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2027.6568814468,
-    "rendimento_percentuale":20.6787771437,
-    "rendimento_netto_percentuale":19.8938559639
+    "valore_totale":2027.6568740843,
+    "rendimento_percentuale":20.6787767055,
+    "rendimento_netto_percentuale":19.8938555285
   },
   {
     "Date":"2025-11-02",
     "capitale_versato":1680.21,
     "costo_totale":1691.21,
-    "valore_totale":2028.5320486191,
-    "rendimento_percentuale":20.730863917,
-    "rendimento_netto_percentuale":19.9456039533
+    "valore_totale":2028.5320412566,
+    "rendimento_percentuale":20.7308634788,
+    "rendimento_netto_percentuale":19.945603518
   },
   {
     "Date":"2025-11-03",
     "capitale_versato":1750.21,
     "costo_totale":1761.21,
-    "valore_totale":2105.0047604223,
-    "rendimento_percentuale":20.2715537234,
-    "rendimento_netto_percentuale":19.5203729494
+    "valore_totale":2105.0047431817,
+    "rendimento_percentuale":20.2715527383,
+    "rendimento_netto_percentuale":19.5203719705
   },
   {
     "Date":"2025-11-04",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2148.708577902,
-    "rendimento_percentuale":18.0375627844,
-    "rendimento_netto_percentuale":17.3285742782
+    "valore_totale":2148.708575201,
+    "rendimento_percentuale":18.037562636,
+    "rendimento_netto_percentuale":17.3285741308
   },
   {
     "Date":"2025-11-05",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2161.7399074548,
-    "rendimento_percentuale":18.7534283029,
-    "rendimento_netto_percentuale":18.0401399755
+    "valore_totale":2161.739917404,
+    "rendimento_percentuale":18.7534288495,
+    "rendimento_netto_percentuale":18.0401405187
   },
   {
     "Date":"2025-11-06",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2117.0740141233,
-    "rendimento_percentuale":16.2997436838,
-    "rendimento_netto_percentuale":15.6011933275
+    "valore_totale":2117.0740240628,
+    "rendimento_percentuale":16.2997442299,
+    "rendimento_netto_percentuale":15.6011938703
   },
   {
     "Date":"2025-11-07",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2098.4018253661,
-    "rendimento_percentuale":15.2740021406,
-    "rendimento_netto_percentuale":14.5816128651
+    "valore_totale":2098.4018131082,
+    "rendimento_percentuale":15.2740014672,
+    "rendimento_netto_percentuale":14.5816121958
   },
   {
     "Date":"2025-11-08",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2097.561767164,
-    "rendimento_percentuale":15.2278542247,
-    "rendimento_netto_percentuale":14.535742135
+    "valore_totale":2097.5617549061,
+    "rendimento_percentuale":15.2278535513,
+    "rendimento_netto_percentuale":14.5357414657
   },
   {
     "Date":"2025-11-09",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2099.6115687047,
-    "rendimento_percentuale":15.3404584096,
-    "rendimento_netto_percentuale":14.6476699668
+    "valore_totale":2099.6115564468,
+    "rendimento_percentuale":15.3404577362,
+    "rendimento_netto_percentuale":14.6476692975
   },
   {
     "Date":"2025-11-10",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2148.775421613,
-    "rendimento_percentuale":18.0412347894,
-    "rendimento_netto_percentuale":17.3322242275
+    "valore_totale":2148.7753938196,
+    "rendimento_percentuale":18.0412332626,
+    "rendimento_netto_percentuale":17.3322227099
   },
   {
     "Date":"2025-11-11",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2140.676339396,
-    "rendimento_percentuale":17.5963182775,
-    "rendimento_netto_percentuale":16.8899800911
+    "valore_totale":2140.676354331,
+    "rendimento_percentuale":17.5963190979,
+    "rendimento_netto_percentuale":16.8899809066
   },
   {
     "Date":"2025-11-12",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2169.0639773188,
-    "rendimento_percentuale":19.1557701399,
-    "rendimento_netto_percentuale":18.4400651603
+    "valore_totale":2169.0639781173,
+    "rendimento_percentuale":19.1557701838,
+    "rendimento_netto_percentuale":18.4400652039
   },
   {
     "Date":"2025-11-13",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2137.0348349148,
-    "rendimento_percentuale":17.3962751826,
-    "rendimento_netto_percentuale":16.6911385481
+    "valore_totale":2137.0348446246,
+    "rendimento_percentuale":17.396275716,
+    "rendimento_netto_percentuale":16.6911390783
   },
   {
     "Date":"2025-11-14",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2122.7013074586,
-    "rendimento_percentuale":16.6088744786,
-    "rendimento_netto_percentuale":15.9084673389
+    "valore_totale":2122.7012976346,
+    "rendimento_percentuale":16.6088739389,
+    "rendimento_netto_percentuale":15.9084668025
   },
   {
     "Date":"2025-11-15",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2123.0398355751,
-    "rendimento_percentuale":16.6274712461,
-    "rendimento_netto_percentuale":15.9269524056
+    "valore_totale":2123.0398257511,
+    "rendimento_percentuale":16.6274707064,
+    "rendimento_netto_percentuale":15.9269518692
   },
   {
     "Date":"2025-11-16",
     "capitale_versato":1820.36,
     "costo_totale":1831.36,
-    "valore_totale":2122.3470520029,
-    "rendimento_percentuale":16.5894137425,
-    "rendimento_netto_percentuale":15.8891234931
+    "valore_totale":2122.347042179,
+    "rendimento_percentuale":16.5894132028,
+    "rendimento_netto_percentuale":15.8891229567
   },
   {
     "Date":"2025-11-17",
     "capitale_versato":1830.42,
     "costo_totale":1841.42,
-    "valore_totale":2116.8072695325,
-    "rendimento_percentuale":15.6459866879,
-    "rendimento_netto_percentuale":14.9551579505
+    "valore_totale":2116.8072469697,
+    "rendimento_percentuale":15.6459854552,
+    "rendimento_netto_percentuale":14.9551567252
   },
   {
     "Date":"2025-11-18",
     "capitale_versato":1830.42,
     "costo_totale":1841.42,
-    "valore_totale":2085.8413536021,
-    "rendimento_percentuale":13.9542484021,
-    "rendimento_netto_percentuale":13.2735255185
+    "valore_totale":2085.8413705035,
+    "rendimento_percentuale":13.9542493255,
+    "rendimento_netto_percentuale":13.2735264363
   },
   {
     "Date":"2025-11-19",
     "capitale_versato":1830.42,
     "costo_totale":1841.42,
-    "valore_totale":2081.6652398125,
-    "rendimento_percentuale":13.7260978252,
-    "rendimento_netto_percentuale":13.0467378334
+    "valore_totale":2081.6652404635,
+    "rendimento_percentuale":13.7260978608,
+    "rendimento_netto_percentuale":13.0467378688
   },
   {
     "Date":"2025-11-20",
     "capitale_versato":1830.42,
     "costo_totale":1841.42,
-    "valore_totale":2064.0706776591,
-    "rendimento_percentuale":12.7648669518,
-    "rendimento_netto_percentuale":12.0912490176
+    "valore_totale":2064.0707007568,
+    "rendimento_percentuale":12.7648682137,
+    "rendimento_netto_percentuale":12.0912502719
   },
   {
     "Date":"2025-11-21",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1828.764687806,
-    "rendimento_percentuale":7.3407693729,
-    "rendimento_netto_percentuale":6.5900033692
+    "valore_totale":1828.764710758,
+    "rendimento_percentuale":7.3407707201,
+    "rendimento_netto_percentuale":6.590004707
   },
   {
     "Date":"2025-11-22",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1828.5384975621,
-    "rendimento_percentuale":7.3274929602,
-    "rendimento_netto_percentuale":6.5768198148
+    "valore_totale":1828.5385205141,
+    "rendimento_percentuale":7.3274943073,
+    "rendimento_netto_percentuale":6.5768211525
   },
   {
     "Date":"2025-11-23",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1830.312223953,
-    "rendimento_percentuale":7.4316032138,
-    "rendimento_netto_percentuale":6.6802018974
+    "valore_totale":1830.312246905,
+    "rendimento_percentuale":7.431604561,
+    "rendimento_netto_percentuale":6.6802032351
   },
   {
     "Date":"2025-11-24",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1851.7724048337,
-    "rendimento_percentuale":8.6912252646,
-    "rendimento_netto_percentuale":7.9310138622
+    "valore_totale":1851.7723950525,
+    "rendimento_percentuale":8.6912246905,
+    "rendimento_netto_percentuale":7.9310132921
   },
   {
     "Date":"2025-11-25",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1852.8150520845,
-    "rendimento_percentuale":8.7524242581,
-    "rendimento_netto_percentuale":7.9917848158
+    "valore_totale":1852.8150473777,
+    "rendimento_percentuale":8.7524239818,
+    "rendimento_netto_percentuale":7.9917845415
   },
   {
     "Date":"2025-11-26",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1870.2795090147,
-    "rendimento_percentuale":9.7775141759,
-    "rendimento_netto_percentuale":9.0097050192
+    "valore_totale":1870.2795047835,
+    "rendimento_percentuale":9.7775139275,
+    "rendimento_netto_percentuale":9.0097047726
   },
   {
     "Date":"2025-11-27",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1868.6432943154,
-    "rendimento_percentuale":9.6814752782,
-    "rendimento_netto_percentuale":8.9143378397
+    "valore_totale":1868.6432747646,
+    "rendimento_percentuale":9.6814741307,
+    "rendimento_netto_percentuale":8.9143367002
   },
   {
     "Date":"2025-11-28",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1872.4115866413,
-    "rendimento_percentuale":9.9026581347,
-    "rendimento_netto_percentuale":9.1339736924
+    "valore_totale":1872.4115814646,
+    "rendimento_percentuale":9.9026578309,
+    "rendimento_netto_percentuale":9.1339733907
   },
   {
     "Date":"2025-11-29",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1872.4935612485,
-    "rendimento_percentuale":9.9074696982,
-    "rendimento_netto_percentuale":9.1387516028
+    "valore_totale":1872.4935560718,
+    "rendimento_percentuale":9.9074693944,
+    "rendimento_netto_percentuale":9.138751301
   },
   {
     "Date":"2025-11-30",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1871.7884549745,
-    "rendimento_percentuale":9.8660829356,
-    "rendimento_netto_percentuale":9.0976543087
+    "valore_totale":1871.7884497978,
+    "rendimento_percentuale":9.8660826318,
+    "rendimento_netto_percentuale":9.097654007
   },
   {
     "Date":"2025-12-01",
     "capitale_versato":1703.7,
     "costo_totale":1715.7,
-    "valore_totale":1865.5016125268,
-    "rendimento_percentuale":9.4970718159,
-    "rendimento_netto_percentuale":8.7312241375
+    "valore_totale":1865.5016143889,
+    "rendimento_percentuale":9.4970719252,
+    "rendimento_netto_percentuale":8.731224246
   },
   {
     "Date":"2025-12-02",
     "capitale_versato":1791.7,
     "costo_totale":1803.7,
-    "valore_totale":1956.2473546901,
-    "rendimento_percentuale":9.1838675387,
-    "rendimento_netto_percentuale":8.4574682425
+    "valore_totale":1956.2473602282,
+    "rendimento_percentuale":9.1838678478,
+    "rendimento_netto_percentuale":8.4574685495
   },
   {
     "Date":"2025-12-03",
@@ -3091,49 +3091,49 @@
     "Date":"2025-12-04",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2022.1490828535,
-    "rendimento_percentuale":9.1932114506,
-    "rendimento_netto_percentuale":8.4902131474
+    "valore_totale":2022.1490777066,
+    "rendimento_percentuale":9.1932111727,
+    "rendimento_netto_percentuale":8.4902128712
   },
   {
     "Date":"2025-12-05",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2023.2403115057,
-    "rendimento_percentuale":9.2521362658,
-    "rendimento_netto_percentuale":8.5487585979
+    "valore_totale":2023.2403213205,
+    "rendimento_percentuale":9.2521367958,
+    "rendimento_netto_percentuale":8.5487591244
   },
   {
     "Date":"2025-12-06",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2023.1003238541,
-    "rendimento_percentuale":9.2445771291,
-    "rendimento_netto_percentuale":8.5412481278
+    "valore_totale":2023.1003336689,
+    "rendimento_percentuale":9.2445776591,
+    "rendimento_netto_percentuale":8.5412486544
   },
   {
     "Date":"2025-12-07",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2023.5288876132,
-    "rendimento_percentuale":9.2677189704,
-    "rendimento_netto_percentuale":8.5642409793
+    "valore_totale":2023.5288974281,
+    "rendimento_percentuale":9.2677195004,
+    "rendimento_netto_percentuale":8.5642415059
   },
   {
     "Date":"2025-12-08",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2021.1324243775,
-    "rendimento_percentuale":9.1383133202,
-    "rendimento_netto_percentuale":8.4356684574
+    "valore_totale":2021.1324104936,
+    "rendimento_percentuale":9.1383125705,
+    "rendimento_netto_percentuale":8.4356677125
   },
   {
     "Date":"2025-12-09",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2026.7778895425,
-    "rendimento_percentuale":9.4431605131,
-    "rendimento_netto_percentuale":8.7385530094
+    "valore_totale":2026.777903869,
+    "rendimento_percentuale":9.4431612867,
+    "rendimento_netto_percentuale":8.738553778
   },
   {
     "Date":"2025-12-10",
@@ -3147,65 +3147,65 @@
     "Date":"2025-12-11",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2018.718700996,
-    "rendimento_percentuale":9.0079756464,
-    "rendimento_netto_percentuale":8.3061699123
+    "valore_totale":2018.7186912302,
+    "rendimento_percentuale":9.0079751191,
+    "rendimento_netto_percentuale":8.3061693884
   },
   {
     "Date":"2025-12-12",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2005.9782522972,
-    "rendimento_percentuale":8.3200093038,
-    "rendimento_netto_percentuale":7.6226327752
+    "valore_totale":2005.9782339064,
+    "rendimento_percentuale":8.3200083107,
+    "rendimento_netto_percentuale":7.6226317885
   },
   {
     "Date":"2025-12-13",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2006.2079697844,
-    "rendimento_percentuale":8.3324137256,
-    "rendimento_netto_percentuale":7.6349573359
+    "valore_totale":2006.2079513936,
+    "rendimento_percentuale":8.3324127325,
+    "rendimento_netto_percentuale":7.6349563492
   },
   {
     "Date":"2025-12-14",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2004.930122681,
-    "rendimento_percentuale":8.2634117761,
-    "rendimento_netto_percentuale":7.5663996288
+    "valore_totale":2004.9301042902,
+    "rendimento_percentuale":8.263410783,
+    "rendimento_netto_percentuale":7.5663986421
   },
   {
     "Date":"2025-12-15",
     "capitale_versato":1851.9,
     "costo_totale":1863.9,
-    "valore_totale":2012.5866735608,
-    "rendimento_percentuale":8.6768547741,
-    "rendimento_netto_percentuale":7.9771808338
+    "valore_totale":2012.5866838275,
+    "rendimento_percentuale":8.6768553284,
+    "rendimento_netto_percentuale":7.9771813846
   },
   {
     "Date":"2025-12-16",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2065.3985673165,
-    "rendimento_percentuale":7.9117523951,
-    "rendimento_netto_percentuale":7.2393945553
+    "valore_totale":2065.3985709027,
+    "rendimento_percentuale":7.9117525825,
+    "rendimento_netto_percentuale":7.2393947415
   },
   {
     "Date":"2025-12-17",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2055.1681997434,
-    "rendimento_percentuale":7.3772420541,
-    "rendimento_netto_percentuale":6.7082145487
+    "valore_totale":2055.1681707727,
+    "rendimento_percentuale":7.3772405405,
+    "rendimento_netto_percentuale":6.7082130445
   },
   {
     "Date":"2025-12-18",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2073.973450707,
-    "rendimento_percentuale":8.3597679539,
-    "rendimento_netto_percentuale":7.6846186964
+    "valore_totale":2073.9734566342,
+    "rendimento_percentuale":8.3597682636,
+    "rendimento_netto_percentuale":7.6846190041
   },
   {
     "Date":"2025-12-19",
@@ -3235,289 +3235,289 @@
     "Date":"2025-12-22",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2093.5332005491,
-    "rendimento_percentuale":9.3817144756,
-    "rendimento_netto_percentuale":8.7001978509
+    "valore_totale":2093.5331722383,
+    "rendimento_percentuale":9.3817129965,
+    "rendimento_netto_percentuale":8.700196381
   },
   {
     "Date":"2025-12-23",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2097.5550885406,
-    "rendimento_percentuale":9.5918477584,
-    "rendimento_netto_percentuale":8.9090218716
+    "valore_totale":2097.555121083,
+    "rendimento_percentuale":9.5918494586,
+    "rendimento_netto_percentuale":8.9090235613
   },
   {
     "Date":"2025-12-24",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2097.0252570039,
-    "rendimento_percentuale":9.564165426,
-    "rendimento_netto_percentuale":8.8815120175
+    "valore_totale":2097.0252748306,
+    "rendimento_percentuale":9.5641663574,
+    "rendimento_netto_percentuale":8.8815129431
   },
   {
     "Date":"2025-12-25",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2096.4469720376,
-    "rendimento_percentuale":9.5339515268,
-    "rendimento_netto_percentuale":8.8514863699
+    "valore_totale":2096.4469898643,
+    "rendimento_percentuale":9.5339524582,
+    "rendimento_netto_percentuale":8.8514872955
   },
   {
     "Date":"2025-12-26",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2097.0948601167,
-    "rendimento_percentuale":9.5678020093,
-    "rendimento_netto_percentuale":8.8851259426
+    "valore_totale":2097.0948761204,
+    "rendimento_percentuale":9.5678028454,
+    "rendimento_netto_percentuale":8.8851267735
   },
   {
     "Date":"2025-12-27",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2097.6655556545,
-    "rendimento_percentuale":9.5976193804,
-    "rendimento_netto_percentuale":8.9147575328
+    "valore_totale":2097.6655716582,
+    "rendimento_percentuale":9.5976202165,
+    "rendimento_netto_percentuale":8.9147583637
   },
   {
     "Date":"2025-12-28",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2097.650236891,
-    "rendimento_percentuale":9.5968190145,
-    "rendimento_netto_percentuale":8.9139621537
+    "valore_totale":2097.6502528947,
+    "rendimento_percentuale":9.5968198506,
+    "rendimento_netto_percentuale":8.9139629846
   },
   {
     "Date":"2025-12-29",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2093.5579189109,
-    "rendimento_percentuale":9.3830059463,
-    "rendimento_netto_percentuale":8.7014812749
+    "valore_totale":2093.5579075417,
+    "rendimento_percentuale":9.3830053523,
+    "rendimento_netto_percentuale":8.7014806846
   },
   {
     "Date":"2025-12-30",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2101.6231373797,
-    "rendimento_percentuale":9.8043928264,
-    "rendimento_netto_percentuale":9.1202426507
+    "valore_totale":2101.6231312399,
+    "rendimento_percentuale":9.8043925056,
+    "rendimento_netto_percentuale":9.1202423319
   },
   {
     "Date":"2025-12-31",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2100.0966970779,
-    "rendimento_percentuale":9.7246402544,
-    "rendimento_netto_percentuale":9.0409869872
+    "valore_totale":2100.0966928092,
+    "rendimento_percentuale":9.7246400314,
+    "rendimento_netto_percentuale":9.0409867656
   },
   {
     "Date":"2026-01-01",
     "capitale_versato":1913.97,
     "costo_totale":1925.97,
-    "valore_totale":2100.863695246,
-    "rendimento_percentuale":9.7647139321,
-    "rendimento_netto_percentuale":9.0808109808
+    "valore_totale":2100.8636909773,
+    "rendimento_percentuale":9.7647137091,
+    "rendimento_netto_percentuale":9.0808107591
   },
   {
     "Date":"2026-01-02",
     "capitale_versato":1971.97,
     "costo_totale":1983.97,
-    "valore_totale":2162.7400970564,
-    "rendimento_percentuale":9.6740871847,
-    "rendimento_netto_percentuale":9.0107258203
+    "valore_totale":2162.7400918172,
+    "rendimento_percentuale":9.674086919,
+    "rendimento_netto_percentuale":9.0107255562
   },
   {
     "Date":"2026-01-03",
     "capitale_versato":1971.97,
     "costo_totale":1983.97,
-    "valore_totale":2163.1107137701,
-    "rendimento_percentuale":9.6928814216,
-    "rendimento_netto_percentuale":9.0294063806
+    "valore_totale":2163.1107085309,
+    "rendimento_percentuale":9.6928811559,
+    "rendimento_netto_percentuale":9.0294061166
   },
   {
     "Date":"2026-01-04",
     "capitale_versato":1971.97,
     "costo_totale":1983.97,
-    "valore_totale":2164.1166851288,
-    "rendimento_percentuale":9.7438949441,
-    "rendimento_netto_percentuale":9.0801113489
+    "valore_totale":2164.1166798896,
+    "rendimento_percentuale":9.7438946784,
+    "rendimento_netto_percentuale":9.0801110848
   },
   {
     "Date":"2026-01-05",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2256.6524030304,
-    "rendimento_percentuale":11.0437060471,
-    "rendimento_netto_percentuale":10.3918562107
+    "valore_totale":2256.6524187499,
+    "rendimento_percentuale":11.0437068206,
+    "rendimento_netto_percentuale":10.3918569797
   },
   {
     "Date":"2026-01-06",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2256.2969421553,
-    "rendimento_percentuale":11.0262147875,
-    "rendimento_netto_percentuale":10.3744676285
+    "valore_totale":2256.2969490198,
+    "rendimento_percentuale":11.0262151253,
+    "rendimento_netto_percentuale":10.3744679643
   },
   {
     "Date":"2026-01-07",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2257.6844147682,
-    "rendimento_percentuale":11.0944885282,
-    "rendimento_netto_percentuale":10.442340588
+    "valore_totale":2257.6844040825,
+    "rendimento_percentuale":11.0944880024,
+    "rendimento_netto_percentuale":10.4423400653
   },
   {
     "Date":"2026-01-08",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2257.5806343317,
-    "rendimento_percentuale":11.0893817762,
-    "rendimento_netto_percentuale":10.4372638137
+    "valore_totale":2257.5806300372,
+    "rendimento_percentuale":11.0893815648,
+    "rendimento_netto_percentuale":10.4372636036
   },
   {
     "Date":"2026-01-09",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2268.8645986853,
-    "rendimento_percentuale":11.6446348666,
-    "rendimento_netto_percentuale":10.989257452
+    "valore_totale":2268.8646012994,
+    "rendimento_percentuale":11.6446349952,
+    "rendimento_netto_percentuale":10.9892575799
   },
   {
     "Date":"2026-01-10",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2268.7935223658,
-    "rendimento_percentuale":11.6411373949,
-    "rendimento_netto_percentuale":10.9857805112
+    "valore_totale":2268.7935249799,
+    "rendimento_percentuale":11.6411375235,
+    "rendimento_netto_percentuale":10.9857806391
   },
   {
     "Date":"2026-01-11",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2269.10125169,
-    "rendimento_percentuale":11.6562799151,
-    "rendimento_netto_percentuale":11.0008341416
+    "valore_totale":2269.1012543041,
+    "rendimento_percentuale":11.6562800437,
+    "rendimento_netto_percentuale":11.0008342695
   },
   {
     "Date":"2026-01-12",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2277.0207185295,
-    "rendimento_percentuale":12.045975265,
-    "rendimento_netto_percentuale":11.3882418981
+    "valore_totale":2277.0207026111,
+    "rendimento_percentuale":12.0459744817,
+    "rendimento_netto_percentuale":11.3882411194
   },
   {
     "Date":"2026-01-13",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2281.2489686638,
-    "rendimento_percentuale":12.2540359146,
-    "rendimento_netto_percentuale":11.5950811881
+    "valore_totale":2281.2489731689,
+    "rendimento_percentuale":12.2540361363,
+    "rendimento_netto_percentuale":11.5950814085
   },
   {
     "Date":"2026-01-14",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2273.7673090787,
-    "rendimento_percentuale":11.8858838649,
-    "rendimento_netto_percentuale":11.2290902681
+    "valore_totale":2273.7673248822,
+    "rendimento_percentuale":11.8858846425,
+    "rendimento_netto_percentuale":11.2290910412
   },
   {
     "Date":"2026-01-15",
     "capitale_versato":2032.22,
     "costo_totale":2044.22,
-    "valore_totale":2290.9788985192,
-    "rendimento_percentuale":12.7328192085,
-    "rendimento_netto_percentuale":12.0710539237
+    "valore_totale":2290.9789232765,
+    "rendimento_percentuale":12.7328204268,
+    "rendimento_netto_percentuale":12.0710551348
   },
   {
     "Date":"2026-01-16",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2311.1745066259,
-    "rendimento_percentuale":12.1766008167,
-    "rendimento_netto_percentuale":11.5270234342
+    "valore_totale":2311.1745154999,
+    "rendimento_percentuale":12.1766012474,
+    "rendimento_netto_percentuale":11.5270238624
   },
   {
     "Date":"2026-01-17",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2310.8946399517,
-    "rendimento_percentuale":12.163017034,
-    "rendimento_netto_percentuale":11.5135183107
+    "valore_totale":2310.8946488256,
+    "rendimento_percentuale":12.1630174647,
+    "rendimento_netto_percentuale":11.5135187389
   },
   {
     "Date":"2026-01-18",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2309.3589911949,
-    "rendimento_percentuale":12.0884818325,
-    "rendimento_netto_percentuale":11.4394147177
+    "valore_totale":2309.3590000688,
+    "rendimento_percentuale":12.0884822632,
+    "rendimento_netto_percentuale":11.4394151459
   },
   {
     "Date":"2026-01-19",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2295.4241456895,
-    "rendimento_percentuale":11.4121315192,
-    "rendimento_netto_percentuale":10.7669809241
+    "valore_totale":2295.4241307843,
+    "rendimento_percentuale":11.4121307957,
+    "rendimento_netto_percentuale":10.7669802048
   },
   {
     "Date":"2026-01-20",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2269.082741523,
-    "rendimento_percentuale":10.1336087717,
-    "rendimento_netto_percentuale":9.4958616765
+    "valore_totale":2269.0827530226,
+    "rendimento_percentuale":10.1336093298,
+    "rendimento_netto_percentuale":9.4958622315
   },
   {
     "Date":"2026-01-21",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2280.0364635705,
-    "rendimento_percentuale":10.6652654259,
-    "rendimento_netto_percentuale":10.024439684
+    "valore_totale":2280.0364678463,
+    "rendimento_percentuale":10.6652656335,
+    "rendimento_netto_percentuale":10.0244398903
   },
   {
     "Date":"2026-01-22",
     "capitale_versato":2060.3,
     "costo_totale":2072.3,
-    "valore_totale":2295.3528169572,
-    "rendimento_percentuale":11.4086694635,
-    "rendimento_netto_percentuale":10.763538916
+    "valore_totale":2295.3528265271,
+    "rendimento_percentuale":11.408669928,
+    "rendimento_netto_percentuale":10.7635393778
   },
   {
     "Date":"2026-01-23",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2293.2957697705,
-    "rendimento_percentuale":11.2818211263,
-    "rendimento_netto_percentuale":10.6375805563
+    "valore_totale":2293.2957889601,
+    "rendimento_percentuale":11.2818220575,
+    "rendimento_netto_percentuale":10.6375814821
   },
   {
     "Date":"2026-01-24",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2293.0932203807,
-    "rendimento_percentuale":11.2719924486,
-    "rendimento_netto_percentuale":10.6278087795
+    "valore_totale":2293.0932395702,
+    "rendimento_percentuale":11.2719933798,
+    "rendimento_netto_percentuale":10.6278097052
   },
   {
     "Date":"2026-01-25",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2290.9565025718,
-    "rendimento_percentuale":11.1683085487,
-    "rendimento_netto_percentuale":10.5247251337
+    "valore_totale":2290.9565217613,
+    "rendimento_percentuale":11.1683094799,
+    "rendimento_netto_percentuale":10.5247260595
   },
   {
     "Date":"2026-01-26",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2287.9243979464,
-    "rendimento_percentuale":11.0211761426,
-    "rendimento_netto_percentuale":10.3784445169
+    "valore_totale":2287.9243772979,
+    "rendimento_percentuale":11.0211751406,
+    "rendimento_netto_percentuale":10.3784435207
   },
   {
     "Date":"2026-01-27",
@@ -3531,57 +3531,57 @@
     "Date":"2026-01-28",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2290.6914357038,
-    "rendimento_percentuale":11.1554462201,
-    "rendimento_netto_percentuale":10.5119372686
+    "valore_totale":2290.6914398765,
+    "rendimento_percentuale":11.1554464226,
+    "rendimento_netto_percentuale":10.5119374699
   },
   {
     "Date":"2026-01-29",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2276.3174795647,
-    "rendimento_percentuale":10.4579522304,
-    "rendimento_netto_percentuale":9.8184812604
+    "valore_totale":2276.3174633085,
+    "rendimento_percentuale":10.4579514416,
+    "rendimento_netto_percentuale":9.8184804761
   },
   {
     "Date":"2026-01-30",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2283.7569087179,
-    "rendimento_percentuale":10.8189493749,
-    "rendimento_netto_percentuale":10.1773884947
+    "valore_totale":2283.7568732558,
+    "rendimento_percentuale":10.8189476541,
+    "rendimento_netto_percentuale":10.1773867839
   },
   {
     "Date":"2026-01-31",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2280.5699688462,
-    "rendimento_percentuale":10.6643036125,
-    "rendimento_netto_percentuale":10.0236380184
+    "valore_totale":2280.5699333841,
+    "rendimento_percentuale":10.6643018917,
+    "rendimento_netto_percentuale":10.0236363076
   },
   {
     "Date":"2026-02-01",
     "capitale_versato":2060.8,
     "costo_totale":2072.8,
-    "valore_totale":2279.3350515002,
-    "rendimento_percentuale":10.60437944,
-    "rendimento_netto_percentuale":9.9640607632
+    "valore_totale":2279.3350160382,
+    "rendimento_percentuale":10.6043777192,
+    "rendimento_netto_percentuale":9.9640590524
   },
   {
     "Date":"2026-02-02",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2340.7425169393,
-    "rendimento_percentuale":10.3551231408,
-    "rendimento_netto_percentuale":9.7343076714
+    "valore_totale":2340.742506607,
+    "rendimento_percentuale":10.3551226537,
+    "rendimento_netto_percentuale":9.7343071871
   },
   {
     "Date":"2026-02-03",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2347.7871480838,
-    "rendimento_percentuale":10.6872447355,
-    "rendimento_netto_percentuale":10.0645608778
+    "valore_totale":2347.7871324895,
+    "rendimento_percentuale":10.6872440003,
+    "rendimento_netto_percentuale":10.0645601467
   },
   {
     "Date":"2026-02-04",
@@ -3595,49 +3595,49 @@
     "Date":"2026-02-05",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2304.3797848277,
-    "rendimento_percentuale":8.6407894407,
-    "rendimento_netto_percentuale":8.0296181533
+    "valore_totale":2304.3797595133,
+    "rendimento_percentuale":8.6407882473,
+    "rendimento_netto_percentuale":8.0296169665
   },
   {
     "Date":"2026-02-06",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2339.2994411684,
-    "rendimento_percentuale":10.2870888298,
-    "rendimento_netto_percentuale":9.6666560953
+    "valore_totale":2339.2994219789,
+    "rendimento_percentuale":10.2870879251,
+    "rendimento_netto_percentuale":9.6666551957
   },
   {
     "Date":"2026-02-07",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2338.536177106,
-    "rendimento_percentuale":10.2511044791,
-    "rendimento_netto_percentuale":9.6308741787
+    "valore_totale":2338.5361579165,
+    "rendimento_percentuale":10.2511035744,
+    "rendimento_netto_percentuale":9.6308732791
   },
   {
     "Date":"2026-02-08",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2338.8209254167,
-    "rendimento_percentuale":10.2645290376,
-    "rendimento_netto_percentuale":9.6442232158
+    "valore_totale":2338.8209062272,
+    "rendimento_percentuale":10.2645281329,
+    "rendimento_netto_percentuale":9.6442223162
   },
   {
     "Date":"2026-02-09",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2353.3541280835,
-    "rendimento_percentuale":10.949701951,
-    "rendimento_netto_percentuale":10.32554161
+    "valore_totale":2353.3541533853,
+    "rendimento_percentuale":10.9497031439,
+    "rendimento_netto_percentuale":10.3255427962
   },
   {
     "Date":"2026-02-10",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2350.4470648413,
-    "rendimento_percentuale":10.8126474396,
-    "rendimento_netto_percentuale":10.1892581145
+    "valore_totale":2350.4470587691,
+    "rendimento_percentuale":10.8126471533,
+    "rendimento_netto_percentuale":10.1892578299
   },
   {
     "Date":"2026-02-11",
@@ -3651,345 +3651,345 @@
     "Date":"2026-02-12",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2332.4420352048,
-    "rendimento_percentuale":9.9637940316,
-    "rendimento_netto_percentuale":9.3451800293
+    "valore_totale":2332.4420248959,
+    "rendimento_percentuale":9.9637935456,
+    "rendimento_netto_percentuale":9.345179546
   },
   {
     "Date":"2026-02-13",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2327.4552227781,
-    "rendimento_percentuale":9.7286890188,
-    "rendimento_netto_percentuale":9.1113976268
+    "valore_totale":2327.455217591,
+    "rendimento_percentuale":9.7286887743,
+    "rendimento_netto_percentuale":9.1113973837
   },
   {
     "Date":"2026-02-14",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2328.8462305111,
-    "rendimento_percentuale":9.794268564,
-    "rendimento_netto_percentuale":9.1766082467
+    "valore_totale":2328.846225324,
+    "rendimento_percentuale":9.7942683195,
+    "rendimento_netto_percentuale":9.1766080036
   },
   {
     "Date":"2026-02-15",
     "capitale_versato":2121.1,
     "costo_totale":2133.1,
-    "valore_totale":2328.1285357305,
-    "rendimento_percentuale":9.760432593,
-    "rendimento_netto_percentuale":9.1429626239
+    "valore_totale":2328.1285305434,
+    "rendimento_percentuale":9.7604323485,
+    "rendimento_netto_percentuale":9.1429623807
   },
   {
     "Date":"2026-02-16",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2336.418130829,
-    "rendimento_percentuale":9.6297435155,
-    "rendimento_netto_percentuale":9.0159123003
+    "valore_totale":2336.4181256415,
+    "rendimento_percentuale":9.6297432721,
+    "rendimento_netto_percentuale":9.0159120583
   },
   {
     "Date":"2026-02-17",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2338.3761703474,
-    "rendimento_percentuale":9.721618924,
-    "rendimento_netto_percentuale":9.1072732864
+    "valore_totale":2338.3761806791,
+    "rendimento_percentuale":9.7216194088,
+    "rendimento_netto_percentuale":9.1072737685
   },
   {
     "Date":"2026-02-18",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2363.1921990733,
-    "rendimento_percentuale":10.88604015,
-    "rendimento_netto_percentuale":10.2651747663
+    "valore_totale":2363.1921929744,
+    "rendimento_percentuale":10.8860398639,
+    "rendimento_netto_percentuale":10.2651744817
   },
   {
     "Date":"2026-02-19",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2359.5769658129,
-    "rendimento_percentuale":10.7164056613,
-    "rendimento_netto_percentuale":10.0964900831
+    "valore_totale":2359.5769502056,
+    "rendimento_percentuale":10.716404929,
+    "rendimento_netto_percentuale":10.0964893549
   },
   {
     "Date":"2026-02-20",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2373.0595175321,
-    "rendimento_percentuale":11.3490358688,
-    "rendimento_netto_percentuale":10.7255781117
+    "valore_totale":2373.0595523551,
+    "rendimento_percentuale":11.3490375028,
+    "rendimento_netto_percentuale":10.7255797365
   },
   {
     "Date":"2026-02-21",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2373.1429794807,
-    "rendimento_percentuale":11.3529520822,
-    "rendimento_netto_percentuale":10.7294723977
+    "valore_totale":2373.1430143037,
+    "rendimento_percentuale":11.3529537162,
+    "rendimento_netto_percentuale":10.7294740225
   },
   {
     "Date":"2026-02-22",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2372.3796733318,
-    "rendimento_percentuale":11.3171361226,
-    "rendimento_netto_percentuale":10.6938569764
+    "valore_totale":2372.3797081548,
+    "rendimento_percentuale":11.3171377566,
+    "rendimento_netto_percentuale":10.6938586012
   },
   {
     "Date":"2026-02-23",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2368.1936922717,
-    "rendimento_percentuale":11.1207209245,
-    "rendimento_netto_percentuale":10.4985415326
+    "valore_totale":2368.193707224,
+    "rendimento_percentuale":11.1207216261,
+    "rendimento_netto_percentuale":10.4985422302
   },
   {
     "Date":"2026-02-24",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2373.224216952,
-    "rendimento_percentuale":11.3567639184,
-    "rendimento_netto_percentuale":10.7332628909
+    "valore_totale":2373.2241935105,
+    "rendimento_percentuale":11.3567628184,
+    "rendimento_netto_percentuale":10.7332617972
   },
   {
     "Date":"2026-02-25",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2390.5820924232,
-    "rendimento_percentuale":12.1712326176,
-    "rendimento_netto_percentuale":11.5431712738
+    "valore_totale":2390.5820975923,
+    "rendimento_percentuale":12.1712328602,
+    "rendimento_netto_percentuale":11.543171515
   },
   {
     "Date":"2026-02-26",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2381.8594017012,
-    "rendimento_percentuale":11.7619452841,
-    "rendimento_netto_percentuale":11.1361755934
+    "valore_totale":2381.8593877221,
+    "rendimento_percentuale":11.7619446282,
+    "rendimento_netto_percentuale":11.1361749412
   },
   {
     "Date":"2026-02-27",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2372.3141883631,
-    "rendimento_percentuale":11.3140634276,
-    "rendimento_netto_percentuale":10.6908014858
+    "valore_totale":2372.3141727745,
+    "rendimento_percentuale":11.3140626962,
+    "rendimento_netto_percentuale":10.6908007584
   },
   {
     "Date":"2026-02-28",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2372.9931437732,
-    "rendimento_percentuale":11.3459214698,
-    "rendimento_netto_percentuale":10.7224811507
+    "valore_totale":2372.9931281847,
+    "rendimento_percentuale":11.3459207384,
+    "rendimento_netto_percentuale":10.7224804233
   },
   {
     "Date":"2026-03-01",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2372.5351897189,
-    "rendimento_percentuale":11.3244332846,
-    "rendimento_netto_percentuale":10.7011132806
+    "valore_totale":2372.5351741303,
+    "rendimento_percentuale":11.3244325532,
+    "rendimento_netto_percentuale":10.7011125533
   },
   {
     "Date":"2026-03-02",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2372.9749754452,
-    "rendimento_percentuale":11.345068973,
-    "rendimento_netto_percentuale":10.7216334271
+    "valore_totale":2372.9749614317,
+    "rendimento_percentuale":11.3450683154,
+    "rendimento_netto_percentuale":10.7216327732
   },
   {
     "Date":"2026-03-03",
     "capitale_versato":2131.19,
     "costo_totale":2143.19,
-    "valore_totale":2332.3217285309,
-    "rendimento_percentuale":9.4375315449,
-    "rendimento_netto_percentuale":8.8247765495
+    "valore_totale":2332.3217066219,
+    "rendimento_percentuale":9.4375305168,
+    "rendimento_netto_percentuale":8.8247755272
   },
   {
     "Date":"2026-03-04",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2419.398472389,
-    "rendimento_percentuale":10.3971851935,
-    "rendimento_netto_percentuale":9.7959861128
+    "valore_totale":2419.3984829321,
+    "rendimento_percentuale":10.3971856746,
+    "rendimento_netto_percentuale":9.7959865912
   },
   {
     "Date":"2026-03-05",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2396.1199775031,
-    "rendimento_percentuale":9.3349871553,
-    "rendimento_netto_percentuale":8.7395725743
+    "valore_totale":2396.1200124456,
+    "rendimento_percentuale":9.3349887497,
+    "rendimento_netto_percentuale":8.73957416
   },
   {
     "Date":"2026-03-06",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2385.0494326838,
-    "rendimento_percentuale":8.8298380447,
-    "rendimento_netto_percentuale":8.2371743959
+    "valore_totale":2385.0494221368,
+    "rendimento_percentuale":8.8298375634,
+    "rendimento_netto_percentuale":8.2371739173
   },
   {
     "Date":"2026-03-07",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2384.6396427593,
-    "rendimento_percentuale":8.8111393248,
-    "rendimento_netto_percentuale":8.2185775053
+    "valore_totale":2384.6396322124,
+    "rendimento_percentuale":8.8111388436,
+    "rendimento_netto_percentuale":8.2185770266
   },
   {
     "Date":"2026-03-08",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2384.3067109241,
-    "rendimento_percentuale":8.7959476407,
-    "rendimento_netto_percentuale":8.2034685517
+    "valore_totale":2384.3067003772,
+    "rendimento_percentuale":8.7959471594,
+    "rendimento_netto_percentuale":8.2034680731
   },
   {
     "Date":"2026-03-09",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2381.1584039093,
-    "rendimento_percentuale":8.6522903488,
-    "rendimento_netto_percentuale":8.0605935862
+    "valore_totale":2381.1583793772,
+    "rendimento_percentuale":8.6522892294,
+    "rendimento_netto_percentuale":8.0605924729
   },
   {
     "Date":"2026-03-10",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2408.2472660229,
-    "rendimento_percentuale":9.8883554954,
-    "rendimento_netto_percentuale":9.2899273906
+    "valore_totale":2408.2472713222,
+    "rendimento_percentuale":9.8883557372,
+    "rendimento_netto_percentuale":9.2899276311
   },
   {
     "Date":"2026-03-11",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2400.1727266859,
-    "rendimento_percentuale":9.5199141556,
-    "rendimento_netto_percentuale":8.9234925023
+    "valore_totale":2400.1727213839,
+    "rendimento_percentuale":9.5199139137,
+    "rendimento_netto_percentuale":8.9234922617
   },
   {
     "Date":"2026-03-12",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2388.0421152519,
-    "rendimento_percentuale":8.9663941909,
-    "rendimento_netto_percentuale":8.3729868871
+    "valore_totale":2388.0421205249,
+    "rendimento_percentuale":8.9663944315,
+    "rendimento_netto_percentuale":8.3729871264
   },
   {
     "Date":"2026-03-13",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2382.190661759,
-    "rendimento_percentuale":8.6993922885,
-    "rendimento_netto_percentuale":8.107439019
+    "valore_totale":2382.1906703225,
+    "rendimento_percentuale":8.6993926792,
+    "rendimento_netto_percentuale":8.1074394076
   },
   {
     "Date":"2026-03-14",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2382.3412099996,
-    "rendimento_percentuale":8.7062618067,
-    "rendimento_netto_percentuale":8.1142711274
+    "valore_totale":2382.3412185631,
+    "rendimento_percentuale":8.7062621975,
+    "rendimento_netto_percentuale":8.114271516
   },
   {
     "Date":"2026-03-15",
     "capitale_versato":2191.54,
     "costo_totale":2203.54,
-    "valore_totale":2383.5755030673,
-    "rendimento_percentuale":8.7625826162,
-    "rendimento_netto_percentuale":8.1702852259
+    "valore_totale":2383.5755116308,
+    "rendimento_percentuale":8.762583007,
+    "rendimento_netto_percentuale":8.1702856145
   },
   {
     "Date":"2026-03-16",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2402.6803304324,
-    "rendimento_percentuale":9.1313898018,
-    "rendimento_netto_percentuale":8.5397955599
+    "valore_totale":2402.680299538,
+    "rendimento_percentuale":9.1313883986,
+    "rendimento_netto_percentuale":8.5397941643
   },
   {
     "Date":"2026-03-17",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2408.8000437457,
-    "rendimento_percentuale":9.409351381,
-    "rendimento_netto_percentuale":8.8162503273
+    "valore_totale":2408.8000447384,
+    "rendimento_percentuale":9.4093514261,
+    "rendimento_netto_percentuale":8.8162503722
   },
   {
     "Date":"2026-03-18",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2391.4392837482,
-    "rendimento_percentuale":8.6208137456,
-    "rendimento_netto_percentuale":8.0319873036
+    "valore_totale":2391.4392784132,
+    "rendimento_percentuale":8.6208135033,
+    "rendimento_netto_percentuale":8.0319870626
   },
   {
     "Date":"2026-03-19",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2354.8593615815,
-    "rendimento_percentuale":6.9593285724,
-    "rendimento_netto_percentuale":6.3795089347
+    "valore_totale":2354.8593829395,
+    "rendimento_percentuale":6.9593295425,
+    "rendimento_netto_percentuale":6.3795098995
   },
   {
     "Date":"2026-03-20",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2321.4208563377,
-    "rendimento_percentuale":5.4405287121,
-    "rendimento_netto_percentuale":4.8689423907
+    "valore_totale":2321.4208649525,
+    "rendimento_percentuale":5.4405291034,
+    "rendimento_netto_percentuale":4.8689427799
   },
   {
     "Date":"2026-03-21",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2320.3140472197,
-    "rendimento_percentuale":5.3902566823,
-    "rendimento_netto_percentuale":4.8189428823
+    "valore_totale":2320.3140558345,
+    "rendimento_percentuale":5.3902570736,
+    "rendimento_netto_percentuale":4.8189432715
   },
   {
     "Date":"2026-03-22",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2319.8553148296,
-    "rendimento_percentuale":5.3694207422,
-    "rendimento_netto_percentuale":4.7982198926
+    "valore_totale":2319.8553234444,
+    "rendimento_percentuale":5.3694211335,
+    "rendimento_netto_percentuale":4.7982202817
   },
   {
     "Date":"2026-03-23",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2331.6760155837,
-    "rendimento_percentuale":5.9063250842,
-    "rendimento_netto_percentuale":5.3322137106
+    "valore_totale":2331.6760102583,
+    "rendimento_percentuale":5.9063248423,
+    "rendimento_netto_percentuale":5.33221347
   },
   {
     "Date":"2026-03-24",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2329.7582930206,
-    "rendimento_percentuale":5.8192208091,
-    "rendimento_netto_percentuale":5.2455816222
+    "valore_totale":2329.7583059827,
+    "rendimento_percentuale":5.8192213978,
+    "rendimento_netto_percentuale":5.2455822077
   },
   {
     "Date":"2026-03-25",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2352.7320993542,
-    "rendimento_percentuale":6.8627068619,
-    "rendimento_netto_percentuale":6.2834110042
+    "valore_totale":2352.7320940537,
+    "rendimento_percentuale":6.8627066211,
+    "rendimento_netto_percentuale":6.2834107648
   },
   {
     "Date":"2026-03-26",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2318.2996398903,
-    "rendimento_percentuale":5.2987609187,
-    "rendimento_netto_percentuale":4.7279431114
+    "valore_totale":2318.2996293008,
+    "rendimento_percentuale":5.2987604377,
+    "rendimento_netto_percentuale":4.727942633
   },
   {
     "Date":"2026-03-27",
@@ -4019,89 +4019,89 @@
     "Date":"2026-03-30",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2310.2888319815,
-    "rendimento_percentuale":4.9349045249,
-    "rendimento_netto_percentuale":4.3660591596
+    "valore_totale":2310.2888234454,
+    "rendimento_percentuale":4.9349041372,
+    "rendimento_netto_percentuale":4.366058774
   },
   {
     "Date":"2026-03-31",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2325.9722725396,
-    "rendimento_percentuale":5.6472571601,
-    "rendimento_netto_percentuale":5.0745501771
+    "valore_totale":2325.9722640333,
+    "rendimento_percentuale":5.6472567737,
+    "rendimento_netto_percentuale":5.0745497928
   },
   {
     "Date":"2026-04-01",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2357.9449174475,
-    "rendimento_percentuale":7.0994766378,
-    "rendimento_netto_percentuale":6.5188972664
+    "valore_totale":2357.9449280253,
+    "rendimento_percentuale":7.0994771182,
+    "rendimento_netto_percentuale":6.5188977442
   },
   {
     "Date":"2026-04-02",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2355.6193567157,
-    "rendimento_percentuale":6.9938480731,
-    "rendimento_netto_percentuale":6.4138413073
+    "valore_totale":2355.6193629521,
+    "rendimento_percentuale":6.9938483563,
+    "rendimento_netto_percentuale":6.4138415891
   },
   {
     "Date":"2026-04-03",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2357.065322003,
-    "rendimento_percentuale":7.0595248089,
-    "rendimento_netto_percentuale":6.4791620138
+    "valore_totale":2357.0653282658,
+    "rendimento_percentuale":7.0595250934,
+    "rendimento_netto_percentuale":6.4791622967
   },
   {
     "Date":"2026-04-04",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2357.1886576207,
-    "rendimento_percentuale":7.0651267973,
-    "rendimento_netto_percentuale":6.4847336342
+    "valore_totale":2357.1886638835,
+    "rendimento_percentuale":7.0651270818,
+    "rendimento_netto_percentuale":6.4847339171
   },
   {
     "Date":"2026-04-05",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2357.8969571364,
-    "rendimento_percentuale":7.0972982475,
-    "rendimento_netto_percentuale":6.516730685
+    "valore_totale":2357.8969633991,
+    "rendimento_percentuale":7.097298532,
+    "rendimento_netto_percentuale":6.516730968
   },
   {
     "Date":"2026-04-06",
     "capitale_versato":2201.64,
     "costo_totale":2213.64,
-    "valore_totale":2357.3485082524,
-    "rendimento_percentuale":7.0723873227,
-    "rendimento_netto_percentuale":6.4919548008
+    "valore_totale":2357.3485126092,
+    "rendimento_percentuale":7.0723875206,
+    "rendimento_netto_percentuale":6.4919549976
   },
   {
     "Date":"2026-04-07",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2408.9362122045,
-    "rendimento_percentuale":6.4939705843,
-    "rendimento_netto_percentuale":5.9320070097
+    "valore_totale":2408.9362174783,
+    "rendimento_percentuale":6.4939708174,
+    "rendimento_netto_percentuale":5.9320072417
   },
   {
     "Date":"2026-04-08",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2458.4495636303,
-    "rendimento_percentuale":8.6828510385,
-    "rendimento_netto_percentuale":8.1093368468
+    "valore_totale":2458.4495286969,
+    "rendimento_percentuale":8.6828494941,
+    "rendimento_netto_percentuale":8.1093353106
   },
   {
     "Date":"2026-04-09",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2459.5856357245,
-    "rendimento_percentuale":8.7330743808,
-    "rendimento_netto_percentuale":8.159295163
+    "valore_totale":2459.5856391334,
+    "rendimento_percentuale":8.7330745315,
+    "rendimento_netto_percentuale":8.1592953129
   },
   {
     "Date":"2026-04-10",
@@ -4131,73 +4131,73 @@
     "Date":"2026-04-13",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2462.5066217117,
-    "rendimento_percentuale":8.8622049881,
-    "rendimento_netto_percentuale":8.2877443542
+    "valore_totale":2462.5066409012,
+    "rendimento_percentuale":8.8622058364,
+    "rendimento_netto_percentuale":8.287745198
   },
   {
     "Date":"2026-04-14",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2486.6321352136,
-    "rendimento_percentuale":9.9287428699,
-    "rendimento_netto_percentuale":9.3486541668
+    "valore_totale":2486.6321299826,
+    "rendimento_percentuale":9.9287426386,
+    "rendimento_netto_percentuale":9.3486539367
   },
   {
     "Date":"2026-04-15",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2494.9752698263,
-    "rendimento_percentuale":10.2975751899,
-    "rendimento_netto_percentuale":9.7155401764
+    "valore_totale":2494.9752951419,
+    "rendimento_percentuale":10.2975763091,
+    "rendimento_netto_percentuale":9.7155412896
   },
   {
     "Date":"2026-04-16",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2503.3772722188,
-    "rendimento_percentuale":10.6690099299,
-    "rendimento_netto_percentuale":10.085014873
+    "valore_totale":2503.377277432,
+    "rendimento_percentuale":10.6690101604,
+    "rendimento_netto_percentuale":10.0850151023
   },
   {
     "Date":"2026-04-17",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2534.9838452172,
-    "rendimento_percentuale":12.0662696158,
-    "rendimento_netto_percentuale":11.4749012866
+    "valore_totale":2534.9838494731,
+    "rendimento_percentuale":12.0662698039,
+    "rendimento_netto_percentuale":11.4749014737
   },
   {
     "Date":"2026-04-18",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2534.0263193396,
-    "rendimento_percentuale":12.0239394237,
-    "rendimento_netto_percentuale":11.4327944689
+    "valore_totale":2534.0263235955,
+    "rendimento_percentuale":12.0239396118,
+    "rendimento_netto_percentuale":11.432794656
   },
   {
     "Date":"2026-04-19",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2533.0559104799,
-    "rendimento_percentuale":11.9810397022,
-    "rendimento_netto_percentuale":11.3901211272
+    "valore_totale":2533.0559147358,
+    "rendimento_percentuale":11.9810398904,
+    "rendimento_netto_percentuale":11.3901213143
   },
   {
     "Date":"2026-04-20",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2520.5065886936,
-    "rendimento_percentuale":11.4262607511,
-    "rendimento_netto_percentuale":10.8382697179
+    "valore_totale":2520.5065938776,
+    "rendimento_percentuale":11.4262609802,
+    "rendimento_netto_percentuale":10.8382699459
   },
   {
     "Date":"2026-04-21",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2511.5058119138,
-    "rendimento_percentuale":11.0283554629,
-    "rendimento_netto_percentuale":10.4424641569
+    "valore_totale":2511.5058198045,
+    "rendimento_percentuale":11.0283558118,
+    "rendimento_netto_percentuale":10.4424645039
   },
   {
     "Date":"2026-04-22",
@@ -4219,25 +4219,25 @@
     "Date":"2026-04-24",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2521.2760052834,
-    "rendimento_percentuale":11.4602750298,
-    "rendimento_netto_percentuale":10.8721045049
+    "valore_totale":2521.2759965724,
+    "rendimento_percentuale":11.4602746447,
+    "rendimento_netto_percentuale":10.8721041218
   },
   {
     "Date":"2026-04-25",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2521.2351917724,
-    "rendimento_percentuale":11.4584707508,
-    "rendimento_netto_percentuale":10.8703097471
+    "valore_totale":2521.2351830614,
+    "rendimento_percentuale":11.4584703657,
+    "rendimento_netto_percentuale":10.870309364
   },
   {
     "Date":"2026-04-26",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2521.7279196323,
-    "rendimento_percentuale":11.4802532065,
-    "rendimento_netto_percentuale":10.8919772578
+    "valore_totale":2521.7279109213,
+    "rendimento_percentuale":11.4802528214,
+    "rendimento_netto_percentuale":10.8919768747
   },
   {
     "Date":"2026-04-27",
@@ -4251,161 +4251,161 @@
     "Date":"2026-04-28",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2517.9088559665,
-    "rendimento_percentuale":11.3114204862,
-    "rendimento_netto_percentuale":10.7240354596
+    "valore_totale":2517.9088621321,
+    "rendimento_percentuale":11.3114207588,
+    "rendimento_netto_percentuale":10.7240357308
   },
   {
     "Date":"2026-04-29",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2514.5166294376,
-    "rendimento_percentuale":11.1614573322,
-    "rendimento_netto_percentuale":10.574863654
+    "valore_totale":2514.5166093332,
+    "rendimento_percentuale":11.1614564434,
+    "rendimento_netto_percentuale":10.5748627699
   },
   {
     "Date":"2026-04-30",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2524.5980884692,
-    "rendimento_percentuale":11.6071372951,
-    "rendimento_netto_percentuale":11.0181917851
+    "valore_totale":2524.598098947,
+    "rendimento_percentuale":11.6071377583,
+    "rendimento_netto_percentuale":11.0181922458
   },
   {
     "Date":"2026-05-01",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2522.7662843082,
-    "rendimento_percentuale":11.5261571108,
-    "rendimento_netto_percentuale":10.9376389293
+    "valore_totale":2522.7662738701,
+    "rendimento_percentuale":11.5261566493,
+    "rendimento_netto_percentuale":10.9376384703
   },
   {
     "Date":"2026-05-02",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2522.9982241131,
-    "rendimento_percentuale":11.5364106786,
-    "rendimento_netto_percentuale":10.9478383895
+    "valore_totale":2522.998213675,
+    "rendimento_percentuale":11.5364102171,
+    "rendimento_netto_percentuale":10.9478379305
   },
   {
     "Date":"2026-05-03",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2522.8988205647,
-    "rendimento_percentuale":11.5320162581,
-    "rendimento_netto_percentuale":10.9434671582
+    "valore_totale":2522.8988101266,
+    "rendimento_percentuale":11.5320157967,
+    "rendimento_netto_percentuale":10.9434666992
   },
   {
     "Date":"2026-05-04",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2518.9256942243,
-    "rendimento_percentuale":11.3563727531,
-    "rendimento_netto_percentuale":10.7687505156
+    "valore_totale":2518.9256802846,
+    "rendimento_percentuale":11.3563721369,
+    "rendimento_netto_percentuale":10.7687499026
   },
   {
     "Date":"2026-05-05",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2538.3271239027,
-    "rendimento_percentuale":12.2140688893,
-    "rendimento_netto_percentuale":11.6219206304
+    "valore_totale":2538.327130085,
+    "rendimento_percentuale":12.2140691626,
+    "rendimento_netto_percentuale":11.6219209022
   },
   {
     "Date":"2026-05-06",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2581.2109264639,
-    "rendimento_percentuale":14.1098710219,
-    "rendimento_netto_percentuale":13.5077187061
+    "valore_totale":2581.2109072744,
+    "rendimento_percentuale":14.1098701736,
+    "rendimento_netto_percentuale":13.5077178622
   },
   {
     "Date":"2026-05-07",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2582.6371031548,
-    "rendimento_percentuale":14.1729192744,
-    "rendimento_netto_percentuale":13.570434256
+    "valore_totale":2582.6371223443,
+    "rendimento_percentuale":14.1729201227,
+    "rendimento_netto_percentuale":13.5704350998
   },
   {
     "Date":"2026-05-08",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2584.1810002197,
-    "rendimento_percentuale":14.2411716954,
-    "rendimento_netto_percentuale":13.6383265123
+    "valore_totale":2584.1809810302,
+    "rendimento_percentuale":14.2411708471,
+    "rendimento_netto_percentuale":13.6383256684
   },
   {
     "Date":"2026-05-09",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2584.4442551201,
-    "rendimento_percentuale":14.2528096373,
-    "rendimento_netto_percentuale":13.6499030413
+    "valore_totale":2584.4442359305,
+    "rendimento_percentuale":14.252808789,
+    "rendimento_netto_percentuale":13.6499021974
   },
   {
     "Date":"2026-05-10",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2585.6299699721,
-    "rendimento_percentuale":14.3052275809,
-    "rendimento_netto_percentuale":13.7020443779
+    "valore_totale":2585.6299507826,
+    "rendimento_percentuale":14.3052267326,
+    "rendimento_netto_percentuale":13.7020435341
   },
   {
     "Date":"2026-05-11",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2597.2893070881,
-    "rendimento_percentuale":14.8206621938,
-    "rendimento_netto_percentuale":14.214759067
+    "valore_totale":2597.2893019163,
+    "rendimento_percentuale":14.8206619651,
+    "rendimento_netto_percentuale":14.2147588396
   },
   {
     "Date":"2026-05-12",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2573.8067751615,
-    "rendimento_percentuale":13.7825491663,
-    "rendimento_netto_percentuale":13.1821241122
+    "valore_totale":2573.8067508049,
+    "rendimento_percentuale":13.7825480896,
+    "rendimento_netto_percentuale":13.1821230411
   },
   {
     "Date":"2026-05-13",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2596.9218764283,
-    "rendimento_percentuale":14.8044188621,
-    "rendimento_netto_percentuale":14.1986014506
+    "valore_totale":2596.9218825876,
+    "rendimento_percentuale":14.8044191344,
+    "rendimento_netto_percentuale":14.1986017215
   },
   {
     "Date":"2026-05-14",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2627.0232909424,
-    "rendimento_percentuale":16.1351386776,
-    "rendimento_netto_percentuale":15.5222991215
+    "valore_totale":2627.0232856879,
+    "rendimento_percentuale":16.1351384453,
+    "rendimento_netto_percentuale":15.5222988904
   },
   {
     "Date":"2026-05-15",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2590.5394407433,
-    "rendimento_percentuale":14.5222648911,
-    "rendimento_netto_percentuale":13.9179363926
+    "valore_totale":2590.5394661309,
+    "rendimento_percentuale":14.5222660135,
+    "rendimento_netto_percentuale":13.9179375091
   },
   {
     "Date":"2026-05-16",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2589.8835004407,
-    "rendimento_percentuale":14.4932671589,
-    "rendimento_netto_percentuale":13.88909168
+    "valore_totale":2589.8835258284,
+    "rendimento_percentuale":14.4932682812,
+    "rendimento_netto_percentuale":13.8890927964
   },
   {
     "Date":"2026-05-17",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2589.5091329007,
-    "rendimento_percentuale":14.4767171624,
-    "rendimento_netto_percentuale":13.8726290171
+    "valore_totale":2589.5091582883,
+    "rendimento_percentuale":14.4767182847,
+    "rendimento_netto_percentuale":13.8726301335
   },
   {
     "Date":"2026-05-18",
@@ -4427,17 +4427,17 @@
     "Date":"2026-05-20",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2602.9691138878,
-    "rendimento_percentuale":15.0717544291,
-    "rendimento_netto_percentuale":14.4645263007
+    "valore_totale":2602.9691201153,
+    "rendimento_percentuale":15.0717547044,
+    "rendimento_netto_percentuale":14.4645265745
   },
   {
     "Date":"2026-05-21",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2598.3070972602,
-    "rendimento_percentuale":14.8656565428,
-    "rendimento_netto_percentuale":14.259515983
+    "valore_totale":2598.3071025558,
+    "rendimento_percentuale":14.8656567769,
+    "rendimento_netto_percentuale":14.2595162159
   },
   {
     "Date":"2026-05-22",
@@ -4475,81 +4475,81 @@
     "Date":"2026-05-26",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2624.4140654184,
-    "rendimento_percentuale":16.0197903405,
-    "rendimento_netto_percentuale":15.4075594721
+    "valore_totale":2624.4140548981,
+    "rendimento_percentuale":16.0197898754,
+    "rendimento_netto_percentuale":15.4075590094
   },
   {
     "Date":"2026-05-27",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2621.353007596,
-    "rendimento_percentuale":15.884467454,
-    "rendimento_netto_percentuale":15.2729506779
+    "valore_totale":2621.3530234072,
+    "rendimento_percentuale":15.884468153,
+    "rendimento_netto_percentuale":15.2729513732
   },
   {
     "Date":"2026-05-28",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2630.773405764,
-    "rendimento_percentuale":16.3009233154,
-    "rendimento_netto_percentuale":15.6872089217
+    "valore_totale":2630.7733961487,
+    "rendimento_percentuale":16.3009228903,
+    "rendimento_netto_percentuale":15.6872084989
   },
   {
     "Date":"2026-05-29",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2632.7719327733,
-    "rendimento_percentuale":16.3892739639,
-    "rendimento_netto_percentuale":15.7750933481
+    "valore_totale":2632.77192755,
+    "rendimento_percentuale":16.389273733,
+    "rendimento_netto_percentuale":15.7750931184
   },
   {
     "Date":"2026-05-30",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2633.0128542068,
-    "rendimento_percentuale":16.3999245905,
-    "rendimento_netto_percentuale":15.7856877718
+    "valore_totale":2633.0128489835,
+    "rendimento_percentuale":16.3999243596,
+    "rendimento_netto_percentuale":15.7856875421
   },
   {
     "Date":"2026-05-31",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2632.9299049982,
-    "rendimento_percentuale":16.3962575816,
-    "rendimento_netto_percentuale":15.7820401136
+    "valore_totale":2632.9298997749,
+    "rendimento_percentuale":16.3962573507,
+    "rendimento_netto_percentuale":15.7820398839
   },
   {
     "Date":"2026-06-01",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2636.6559038524,
-    "rendimento_percentuale":16.5609761035,
-    "rendimento_netto_percentuale":15.9458894238
+    "valore_totale":2636.6558976473,
+    "rendimento_percentuale":16.5609758292,
+    "rendimento_netto_percentuale":15.9458891509
   },
   {
     "Date":"2026-06-02",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2646.3699034663,
-    "rendimento_percentuale":16.9904114634,
-    "rendimento_netto_percentuale":16.3730586738
+    "valore_totale":2646.3699192793,
+    "rendimento_percentuale":16.9904121624,
+    "rendimento_netto_percentuale":16.3730593692
   },
   {
     "Date":"2026-06-03",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2625.8441636067,
-    "rendimento_percentuale":16.0830119541,
-    "rendimento_netto_percentuale":15.4704474682
+    "valore_totale":2625.8441520902,
+    "rendimento_percentuale":16.083011445,
+    "rendimento_netto_percentuale":15.4704469618
   },
   {
     "Date":"2026-06-04",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2628.8372327685,
-    "rendimento_percentuale":16.2153292059,
-    "rendimento_netto_percentuale":15.6020664882
+    "valore_totale":2628.8372265423,
+    "rendimento_percentuale":16.2153289306,
+    "rendimento_netto_percentuale":15.6020662144
   },
   {
     "Date":"2026-06-05",
@@ -4579,9 +4579,9 @@
     "Date":"2026-06-08",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2596.8837416151,
-    "rendimento_percentuale":14.8027330027,
-    "rendimento_netto_percentuale":14.1969244875
+    "valore_totale":2596.8837585135,
+    "rendimento_percentuale":14.8027337498,
+    "rendimento_netto_percentuale":14.1969252306
   },
   {
     "Date":"2026-06-09",
@@ -4611,25 +4611,25 @@
     "Date":"2026-06-12",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2614.5389687705,
-    "rendimento_percentuale":15.5832332218,
-    "rendimento_netto_percentuale":14.9733060443
+    "valore_totale":2614.5389803329,
+    "rendimento_percentuale":15.583233733,
+    "rendimento_netto_percentuale":14.9733065528
   },
   {
     "Date":"2026-06-13",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2615.1228627755,
-    "rendimento_percentuale":15.6090459397,
-    "rendimento_netto_percentuale":14.9989825498
+    "valore_totale":2615.1228743379,
+    "rendimento_percentuale":15.6090464509,
+    "rendimento_netto_percentuale":14.9989830583
   },
   {
     "Date":"2026-06-14",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2615.8828994573,
-    "rendimento_percentuale":15.6426455526,
-    "rendimento_netto_percentuale":15.0324048591
+    "valore_totale":2615.8829110197,
+    "rendimento_percentuale":15.6426460637,
+    "rendimento_netto_percentuale":15.0324053675
   },
   {
     "Date":"2026-06-15",
@@ -4643,9 +4643,9 @@
     "Date":"2026-06-16",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2640.2705759454,
-    "rendimento_percentuale":16.720773105,
-    "rendimento_netto_percentuale":16.1048431842
+    "valore_totale":2640.2705653859,
+    "rendimento_percentuale":16.7207726382,
+    "rendimento_netto_percentuale":16.1048427198
   },
   {
     "Date":"2026-06-17",
@@ -4659,153 +4659,153 @@
     "Date":"2026-06-18",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2654.1539086132,
-    "rendimento_percentuale":17.3345258534,
-    "rendimento_netto_percentuale":16.7153571887
+    "valore_totale":2654.1539023317,
+    "rendimento_percentuale":17.3345255757,
+    "rendimento_netto_percentuale":16.7153569124
   },
   {
     "Date":"2026-06-19",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2652.5565354606,
-    "rendimento_percentuale":17.2639093677,
-    "rendimento_netto_percentuale":16.6451133428
+    "valore_totale":2652.5565291524,
+    "rendimento_percentuale":17.2639090888,
+    "rendimento_netto_percentuale":16.6451130654
   },
   {
     "Date":"2026-06-20",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2653.1440099054,
-    "rendimento_percentuale":17.2898803693,
-    "rendimento_netto_percentuale":16.6709472967
+    "valore_totale":2653.1440035972,
+    "rendimento_percentuale":17.2898800904,
+    "rendimento_netto_percentuale":16.6709470193
   },
   {
     "Date":"2026-06-21",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2652.6002968956,
-    "rendimento_percentuale":17.2658439681,
-    "rendimento_netto_percentuale":16.6470377344
+    "valore_totale":2652.6002905874,
+    "rendimento_percentuale":17.2658436892,
+    "rendimento_netto_percentuale":16.647037457
   },
   {
     "Date":"2026-06-22",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2663.2937255119,
-    "rendimento_percentuale":17.7385778108,
-    "rendimento_netto_percentuale":17.1172769833
+    "valore_totale":2663.2937361925,
+    "rendimento_percentuale":17.738578283,
+    "rendimento_netto_percentuale":17.117277453
   },
   {
     "Date":"2026-06-23",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2631.1810803592,
-    "rendimento_percentuale":16.3189457463,
-    "rendimento_netto_percentuale":15.7051362491
+    "valore_totale":2631.1810696453,
+    "rendimento_percentuale":16.3189452726,
+    "rendimento_netto_percentuale":15.705135778
   },
   {
     "Date":"2026-06-24",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2629.0153332099,
-    "rendimento_percentuale":16.2232026494,
-    "rendimento_netto_percentuale":15.6098983839
+    "valore_totale":2629.0153503206,
+    "rendimento_percentuale":16.2232034058,
+    "rendimento_netto_percentuale":15.6098991364
   },
   {
     "Date":"2026-06-25",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2621.53331873,
-    "rendimento_percentuale":15.8924386275,
-    "rendimento_netto_percentuale":15.280879788
+    "valore_totale":2621.533324152,
+    "rendimento_percentuale":15.8924388672,
+    "rendimento_netto_percentuale":15.2808800264
   },
   {
     "Date":"2026-06-26",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2613.2352105871,
-    "rendimento_percentuale":15.5255968324,
-    "rendimento_netto_percentuale":14.9159737994
+    "valore_totale":2613.2352213628,
+    "rendimento_percentuale":15.5255973087,
+    "rendimento_netto_percentuale":14.9159742732
   },
   {
     "Date":"2026-06-27",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2613.1094051101,
-    "rendimento_percentuale":15.5200352386,
-    "rendimento_netto_percentuale":14.9104415538
+    "valore_totale":2613.1094158857,
+    "rendimento_percentuale":15.5200357149,
+    "rendimento_netto_percentuale":14.9104420277
   },
   {
     "Date":"2026-06-28",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2613.0729619282,
-    "rendimento_percentuale":15.5184241626,
-    "rendimento_netto_percentuale":14.9088389794
+    "valore_totale":2613.0729727038,
+    "rendimento_percentuale":15.518424639,
+    "rendimento_netto_percentuale":14.9088394533
   },
   {
     "Date":"2026-06-29",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2611.8505652228,
-    "rendimento_percentuale":15.4643845919,
-    "rendimento_netto_percentuale":14.855084573
+    "valore_totale":2611.8505588742,
+    "rendimento_percentuale":15.4643843112,
+    "rendimento_netto_percentuale":14.8550842938
   },
   {
     "Date":"2026-06-30",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2633.8356218754,
-    "rendimento_percentuale":16.4362974074,
-    "rendimento_netto_percentuale":15.8218686512
+    "valore_totale":2633.8356325941,
+    "rendimento_percentuale":16.4362978813,
+    "rendimento_netto_percentuale":15.8218691225
   },
   {
     "Date":"2026-07-01",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2640.100574079,
-    "rendimento_percentuale":16.7132576824,
-    "rendimento_netto_percentuale":16.0973674201
+    "valore_totale":2640.1005687461,
+    "rendimento_percentuale":16.7132574466,
+    "rendimento_netto_percentuale":16.0973671855
   },
   {
     "Date":"2026-07-02",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2634.593771479,
-    "rendimento_percentuale":16.4698135965,
-    "rendimento_netto_percentuale":15.8552079769
+    "valore_totale":2634.5937607188,
+    "rendimento_percentuale":16.4698131208,
+    "rendimento_netto_percentuale":15.8552075038
   },
   {
     "Date":"2026-07-03",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2647.212164058,
-    "rendimento_percentuale":17.0276460212,
-    "rendimento_netto_percentuale":16.4100967467
+    "valore_totale":2647.2121533399,
+    "rendimento_percentuale":17.0276455474,
+    "rendimento_netto_percentuale":16.4100962753
   },
   {
     "Date":"2026-07-04",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2647.5470974933,
-    "rendimento_percentuale":17.0424527194,
-    "rendimento_netto_percentuale":16.4248253106
+    "valore_totale":2647.5470867752,
+    "rendimento_percentuale":17.0424522455,
+    "rendimento_netto_percentuale":16.4248248393
   },
   {
     "Date":"2026-07-05",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2647.6617875705,
-    "rendimento_percentuale":17.0475229249,
-    "rendimento_netto_percentuale":16.4298687609
+    "valore_totale":2647.6617768524,
+    "rendimento_percentuale":17.0475224511,
+    "rendimento_netto_percentuale":16.4298682896
   },
   {
     "Date":"2026-07-06",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2658.1753784504,
-    "rendimento_percentuale":17.512306522,
-    "rendimento_netto_percentuale":16.8921997173
+    "valore_totale":2658.1753730679,
+    "rendimento_percentuale":17.5123062841,
+    "rendimento_netto_percentuale":16.8921994806
   },
   {
     "Date":"2026-07-07",
@@ -4819,17 +4819,17 @@
     "Date":"2026-07-08",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2623.5396203015,
-    "rendimento_percentuale":15.981132973,
-    "rendimento_netto_percentuale":15.3691060976
+    "valore_totale":2623.5396364358,
+    "rendimento_percentuale":15.9811336862,
+    "rendimento_netto_percentuale":15.3691068071
   },
   {
     "Date":"2026-07-09",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2644.6052923497,
-    "rendimento_percentuale":16.9124017413,
-    "rendimento_netto_percentuale":16.2954606053
+    "valore_totale":2644.6053030684,
+    "rendimento_percentuale":16.9124022152,
+    "rendimento_netto_percentuale":16.2954610767
   },
   {
     "Date":"2026-07-10",
@@ -4867,9 +4867,9 @@
     "Date":"2026-07-14",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2657.2487186477,
-    "rendimento_percentuale":17.4713408537,
-    "rendimento_netto_percentuale":16.8514502229
+    "valore_totale":2657.2487133012,
+    "rendimento_percentuale":17.4713406174,
+    "rendimento_netto_percentuale":16.8514499877
   },
   {
     "Date":"2026-07-15",
@@ -4883,57 +4883,57 @@
     "Date":"2026-07-16",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2643.3187229769,
-    "rendimento_percentuale":16.8555252328,
-    "rendimento_netto_percentuale":16.2388842315
+    "valore_totale":2643.318706936,
+    "rendimento_percentuale":16.8555245237,
+    "rendimento_netto_percentuale":16.2388835261
   },
   {
     "Date":"2026-07-17",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2622.8445502514,
-    "rendimento_percentuale":15.9504053974,
-    "rendimento_netto_percentuale":15.33854067
+    "valore_totale":2622.8445663281,
+    "rendimento_percentuale":15.9504061081,
+    "rendimento_netto_percentuale":15.3385413769
   },
   {
     "Date":"2026-07-18",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2623.1899623413,
-    "rendimento_percentuale":15.9656753347,
-    "rendimento_netto_percentuale":15.3537300286
+    "valore_totale":2623.189978418,
+    "rendimento_percentuale":15.9656760454,
+    "rendimento_netto_percentuale":15.3537307355
   },
   {
     "Date":"2026-07-19",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2623.2838857337,
-    "rendimento_percentuale":15.9698274891,
-    "rendimento_netto_percentuale":15.3578602722
+    "valore_totale":2623.2839018104,
+    "rendimento_percentuale":15.9698281998,
+    "rendimento_netto_percentuale":15.3578609792
   },
   {
     "Date":"2026-07-20",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2631.3891445318,
-    "rendimento_percentuale":16.3281438229,
-    "rendimento_netto_percentuale":15.7142857879
+    "valore_totale":2631.3891328193,
+    "rendimento_percentuale":16.3281433051,
+    "rendimento_netto_percentuale":15.7142852729
   },
   {
     "Date":"2026-07-21",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2651.3553428734,
-    "rendimento_percentuale":17.2108071861,
-    "rendimento_netto_percentuale":16.5922913789
+    "valore_totale":2651.3553438123,
+    "rendimento_percentuale":17.2108072276,
+    "rendimento_netto_percentuale":16.5922914202
   },
   {
     "Date":"2026-07-22",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2661.0117506823,
-    "rendimento_percentuale":17.6376965342,
-    "rendimento_netto_percentuale":17.0169280524
+    "valore_totale":2661.0117399464,
+    "rendimento_percentuale":17.6376960596,
+    "rendimento_netto_percentuale":17.0169275803
   },
   {
     "Date":"2026-07-23",
@@ -5003,25 +5003,25 @@
     "Date":"2026-07-31",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2619.7875812091,
-    "rendimento_percentuale":15.8152632672,
-    "rendimento_netto_percentuale":15.2041116783
+    "valore_totale":2619.7875918334,
+    "rendimento_percentuale":15.8152637369,
+    "rendimento_netto_percentuale":15.2041121455
   },
   {
     "Date":"2026-08-01",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2619.698977654,
-    "rendimento_percentuale":15.8113462916,
-    "rendimento_netto_percentuale":15.2002153724
+    "valore_totale":2619.6989882783,
+    "rendimento_percentuale":15.8113467613,
+    "rendimento_netto_percentuale":15.2002158396
   },
   {
     "Date":"2026-08-02",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2620.223430969,
-    "rendimento_percentuale":15.8345312624,
-    "rendimento_netto_percentuale":15.2232779973
+    "valore_totale":2620.2234415933,
+    "rendimento_percentuale":15.8345317321,
+    "rendimento_netto_percentuale":15.2232784645
   },
   {
     "Date":"2026-08-03",
@@ -5035,25 +5035,25 @@
     "Date":"2026-08-04",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2681.8013852053,
-    "rendimento_percentuale":18.5567622679,
-    "rendimento_netto_percentuale":17.9311439203
+    "valore_totale":2681.8013958446,
+    "rendimento_percentuale":18.5567627383,
+    "rendimento_netto_percentuale":17.9311443882
   },
   {
     "Date":"2026-08-05",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2687.7007818525,
-    "rendimento_percentuale":18.8175621056,
-    "rendimento_netto_percentuale":18.1905675297
+    "valore_totale":2687.7007755847,
+    "rendimento_percentuale":18.8175618285,
+    "rendimento_netto_percentuale":18.1905672541
   },
   {
     "Date":"2026-08-06",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2683.8296413316,
-    "rendimento_percentuale":18.6464271778,
-    "rendimento_netto_percentuale":18.0203356727
+    "valore_totale":2683.8296350773,
+    "rendimento_percentuale":18.6464269013,
+    "rendimento_netto_percentuale":18.0203353977
   },
   {
     "Date":"2026-08-07",
@@ -5083,25 +5083,25 @@
     "Date":"2026-08-10",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2693.2995203815,
-    "rendimento_percentuale":19.0650704842,
-    "rendimento_netto_percentuale":18.4367698185
+    "valore_totale":2693.2995309755,
+    "rendimento_percentuale":19.0650709526,
+    "rendimento_netto_percentuale":18.4367702844
   },
   {
     "Date":"2026-08-11",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2693.5599497765,
-    "rendimento_percentuale":19.0765835165,
-    "rendimento_netto_percentuale":18.4482220971
+    "valore_totale":2693.5599560368,
+    "rendimento_percentuale":19.0765837932,
+    "rendimento_netto_percentuale":18.4482223724
   },
   {
     "Date":"2026-08-12",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2704.2735431632,
-    "rendimento_percentuale":19.550208801,
-    "rendimento_netto_percentuale":18.9193480837
+    "valore_totale":2704.2735537689,
+    "rendimento_percentuale":19.5502092699,
+    "rendimento_netto_percentuale":18.9193485501
   },
   {
     "Date":"2026-08-13",
@@ -5115,33 +5115,33 @@
     "Date":"2026-08-14",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2710.893371331,
-    "rendimento_percentuale":19.8428573912,
-    "rendimento_netto_percentuale":19.2104523813
+    "valore_totale":2710.8933544513,
+    "rendimento_percentuale":19.8428566449,
+    "rendimento_netto_percentuale":19.210451639
   },
   {
     "Date":"2026-08-15",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2710.9285230233,
-    "rendimento_percentuale":19.8444113731,
-    "rendimento_netto_percentuale":19.2119981629
+    "valore_totale":2710.9285061437,
+    "rendimento_percentuale":19.8444106269,
+    "rendimento_netto_percentuale":19.2119974206
   },
   {
     "Date":"2026-08-16",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2710.7188305631,
-    "rendimento_percentuale":19.8351413133,
-    "rendimento_netto_percentuale":19.2027770208
+    "valore_totale":2710.7188136835,
+    "rendimento_percentuale":19.8351405671,
+    "rendimento_netto_percentuale":19.2027762785
   },
   {
     "Date":"2026-08-17",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2709.8062279892,
-    "rendimento_percentuale":19.7947970853,
-    "rendimento_netto_percentuale":19.1626456874
+    "valore_totale":2709.8062342346,
+    "rendimento_percentuale":19.7947973614,
+    "rendimento_netto_percentuale":19.162645962
   },
   {
     "Date":"2026-08-18",
@@ -5163,9 +5163,9 @@
     "Date":"2026-08-20",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2677.1925821598,
-    "rendimento_percentuale":18.3530168414,
-    "rendimento_netto_percentuale":17.7284736487
+    "valore_totale":2677.1925716722,
+    "rendimento_percentuale":18.3530163778,
+    "rendimento_netto_percentuale":17.7284731875
   },
   {
     "Date":"2026-08-21",
@@ -5227,25 +5227,25 @@
     "Date":"2026-08-28",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2698.109300745,
-    "rendimento_percentuale":19.2777006925,
-    "rendimento_netto_percentuale":18.6482779874
+    "valore_totale":2698.1093112482,
+    "rendimento_percentuale":19.2777011568,
+    "rendimento_netto_percentuale":18.6482784493
   },
   {
     "Date":"2026-08-29",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2698.4660846284,
-    "rendimento_percentuale":19.2934733527,
-    "rendimento_netto_percentuale":18.6639674161
+    "valore_totale":2698.4660951317,
+    "rendimento_percentuale":19.2934738171,
+    "rendimento_netto_percentuale":18.6639678779
   },
   {
     "Date":"2026-08-30",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2697.678563726,
-    "rendimento_percentuale":19.2586587207,
-    "rendimento_netto_percentuale":18.6293364992
+    "valore_totale":2697.6785742292,
+    "rendimento_percentuale":19.258659185,
+    "rendimento_netto_percentuale":18.6293369611
   },
   {
     "Date":"2026-08-31",
@@ -5315,9 +5315,9 @@
     "Date":"2026-09-08",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2693.5847276197,
-    "rendimento_percentuale":19.0776788925,
-    "rendimento_netto_percentuale":18.4493116928
+    "valore_totale":2693.5847381489,
+    "rendimento_percentuale":19.077679358,
+    "rendimento_netto_percentuale":18.4493121558
   },
   {
     "Date":"2026-09-09",
@@ -6067,8 +6067,32 @@
     "Date":"2026-12-11",
     "capitale_versato":2262.04,
     "costo_totale":2274.04,
-    "valore_totale":2558.6988289099,
-    "rendimento_percentuale":13.1146588438,
-    "rendimento_netto_percentuale":12.5177582149
+    "valore_totale":2552.5784647045,
+    "rendimento_percentuale":12.8440904982,
+    "rendimento_netto_percentuale":12.2486176454
+  },
+  {
+    "Date":"2026-12-12",
+    "capitale_versato":2262.04,
+    "costo_totale":2274.04,
+    "valore_totale":2552.8204632983,
+    "rendimento_percentuale":12.8547887437,
+    "rendimento_netto_percentuale":12.2592594369
+  },
+  {
+    "Date":"2026-12-13",
+    "capitale_versato":2262.04,
+    "costo_totale":2274.04,
+    "valore_totale":2552.9163707255,
+    "rendimento_percentuale":12.8590286081,
+    "rendimento_netto_percentuale":12.2634769277
+  },
+  {
+    "Date":"2026-12-14",
+    "capitale_versato":2262.04,
+    "costo_totale":2274.04,
+    "valore_totale":2550.3071020405,
+    "rendimento_percentuale":12.7436783629,
+    "rendimento_netto_percentuale":12.1487353802
   }
 ]
