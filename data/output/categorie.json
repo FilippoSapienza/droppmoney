@@ -1,8 +1,8 @@
 [
   {
     "categoria":"Azioni",
-    "valore_attuale":602.03,
-    "peso_percentuale":23.93
+    "valore_attuale":604.0,
+    "peso_percentuale":23.99
   },
   {
     "categoria":"Commodities",
@@ -17,11 +17,11 @@
   {
     "categoria":"Etf",
     "valore_attuale":1280.74,
-    "peso_percentuale":50.9
+    "peso_percentuale":50.86
   },
   {
     "categoria":"Obbligazioni",
     "valore_attuale":495.41,
-    "peso_percentuale":19.69
+    "peso_percentuale":19.67
   }
 ]
