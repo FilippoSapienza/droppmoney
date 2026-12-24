@@ -1,27 +1,27 @@
 [
   {
     "categoria":"Azioni",
-    "valore_attuale":415.71,
-    "peso_percentuale":17.44
+    "valore_attuale":648.52,
+    "peso_percentuale":25.43
   },
   {
     "categoria":"Commodities",
     "valore_attuale":110.03,
-    "peso_percentuale":4.62
+    "peso_percentuale":4.32
   },
   {
     "categoria":"Crypto",
     "valore_attuale":27.19,
-    "peso_percentuale":1.14
+    "peso_percentuale":1.07
   },
   {
     "categoria":"Etf",
-    "valore_attuale":1339.58,
-    "peso_percentuale":56.21
+    "valore_attuale":1273.54,
+    "peso_percentuale":49.94
   },
   {
     "categoria":"Obbligazioni",
     "valore_attuale":490.64,
-    "peso_percentuale":20.59
+    "peso_percentuale":19.24
   }
 ]
