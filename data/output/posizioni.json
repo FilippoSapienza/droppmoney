@@ -2,7 +2,7 @@
   {
     "ticker":"ISP.MI",
     "valore_attuale":235.79,
-    "peso_percentuale":8.96,
+    "peso_percentuale":9.07,
     "prezzo_attuale":5.86,
     "titolo":"Intesa San Paolo",
     "categoria":"Azioni",
@@ -16,7 +16,7 @@
   {
     "ticker":"NVDA",
     "valore_attuale":102.1,
-    "peso_percentuale":3.88,
+    "peso_percentuale":3.93,
     "prezzo_attuale":127.25,
     "titolo":"Nvidia",
     "categoria":"Azioni",
@@ -30,7 +30,7 @@
   {
     "ticker":"CVX",
     "valore_attuale":96.5,
-    "peso_percentuale":3.67,
+    "peso_percentuale":3.71,
     "prezzo_attuale":203.71,
     "titolo":"Chevron",
     "categoria":"Azioni",
@@ -44,7 +44,7 @@
   {
     "ticker":"CVS",
     "valore_attuale":60.63,
-    "peso_percentuale":2.3,
+    "peso_percentuale":2.33,
     "prezzo_attuale":75.14,
     "titolo":"CSV heath",
     "categoria":"Azioni",
@@ -58,7 +58,7 @@
   {
     "ticker":"TSLA",
     "valore_attuale":58.31,
-    "peso_percentuale":2.21,
+    "peso_percentuale":2.24,
     "prezzo_attuale":368.01,
     "titolo":"tesla",
     "categoria":"Azioni",
@@ -72,7 +72,7 @@
   {
     "ticker":"LDO.MI",
     "valore_attuale":51.99,
-    "peso_percentuale":1.97,
+    "peso_percentuale":2.0,
     "prezzo_attuale":62.47,
     "titolo":"Leonardo-Finmeccanica",
     "categoria":"Azioni",
@@ -86,7 +86,7 @@
   {
     "ticker":"ENEL.MI",
     "valore_attuale":48.72,
-    "peso_percentuale":1.85,
+    "peso_percentuale":1.87,
     "prezzo_attuale":10.08,
     "titolo":"Enel",
     "categoria":"Azioni",
@@ -114,7 +114,7 @@
   {
     "ticker":"PPFB.DE",
     "valore_attuale":108.88,
-    "peso_percentuale":4.14,
+    "peso_percentuale":4.19,
     "prezzo_attuale":64.5,
     "titolo":"Physical Gold ETC",
     "categoria":"Commodities",
@@ -128,7 +128,7 @@
   {
     "ticker":"BTC-EUR",
     "valore_attuale":16.28,
-    "peso_percentuale":0.62,
+    "peso_percentuale":0.63,
     "prezzo_attuale":46773.62,
     "titolo":"Bitcoin",
     "categoria":"Crypto",
@@ -170,7 +170,7 @@
   {
     "ticker":"SWDA.MI",
     "valore_attuale":542.2,
-    "peso_percentuale":20.6,
+    "peso_percentuale":20.85,
     "prezzo_attuale":132.61,
     "titolo":"MSCI World",
     "categoria":"Etf",
@@ -184,7 +184,7 @@
   {
     "ticker":"CSSPX.MI",
     "valore_attuale":376.04,
-    "peso_percentuale":14.28,
+    "peso_percentuale":14.46,
     "prezzo_attuale":750.22,
     "titolo":"Core S&P 500",
     "categoria":"Etf",
@@ -198,7 +198,7 @@
   {
     "ticker":"HEMA.MI",
     "valore_attuale":217.45,
-    "peso_percentuale":8.26,
+    "peso_percentuale":8.36,
     "prezzo_attuale":15.11,
     "titolo":"MSCI Emerging Markt",
     "categoria":"Etf",
@@ -212,7 +212,7 @@
   {
     "ticker":"CSSX5E.MI",
     "valore_attuale":66.85,
-    "peso_percentuale":2.54,
+    "peso_percentuale":2.57,
     "prezzo_attuale":247.45,
     "titolo":"Core EURO STOXX 50",
     "categoria":"Etf",
@@ -225,22 +225,22 @@
   },
   {
     "ticker":"QNTM.MI",
-    "valore_attuale":31.37,
-    "peso_percentuale":1.19,
-    "prezzo_attuale":23.25,
+    "valore_attuale":0.0,
+    "peso_percentuale":0.0,
+    "prezzo_attuale":null,
     "titolo":"Quantum Computing USD",
     "categoria":"Etf",
     "var_oggi_pct":0.0,
     "var_oggi_eur":0.0,
     "pmc":22.23,
     "quantit\u00e0_totale":1.35,
-    "pl_eur":1.37,
-    "pl_pct":4.55
+    "pl_eur":-30.0,
+    "pl_pct":null
   },
   {
     "ticker":"BTP10.MI",
     "valore_attuale":324.5,
-    "peso_percentuale":12.33,
+    "peso_percentuale":12.48,
     "prezzo_attuale":150.74,
     "titolo":"Amundi Btp Italy 10y",
     "categoria":"Obbligazioni",
@@ -254,7 +254,7 @@
   {
     "ticker":"IBGX.MI",
     "valore_attuale":263.11,
-    "peso_percentuale":9.99,
+    "peso_percentuale":10.12,
     "prezzo_attuale":156.8,
     "titolo":"Euro Govt Bond 3-5y",
     "categoria":"Obbligazioni",
@@ -268,7 +268,7 @@
   {
     "ticker":"IBGX.MI",
     "valore_attuale":263.11,
-    "peso_percentuale":9.99,
+    "peso_percentuale":10.12,
     "prezzo_attuale":156.8,
     "titolo":"Amundi Btp Italy 10y",
     "categoria":"Obbligazioni",
@@ -282,7 +282,7 @@
   {
     "ticker":"OBBL2030",
     "valore_attuale":19.99,
-    "peso_percentuale":0.76,
+    "peso_percentuale":0.77,
     "prezzo_attuale":19.99,
     "titolo":"obbligazioni dic 2030",
     "categoria":"Obbligazioni",
